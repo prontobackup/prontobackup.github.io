@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Restauração de VM com queda de conexão com o host | Ajuda ProntoBackup</title>
+<meta name="description" content="Durante a restauração de uma VM, a Atividade mostra &#34;aguardando nova tentativa&#34; com o motivo e a hora da próxima tentativa.">
+
+<link rel="canonical" href="https://prontobackup.github.io/ajuda/restauracao-vm-queda-conexao/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProntoBackup">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Restauração de VM com queda de conexão com o host | Ajuda ProntoBackup">
+<meta property="og:description" content="Durante a restauração de uma VM, a Atividade mostra &#34;aguardando nova tentativa&#34; com o motivo e a hora da próxima tentativa.">
+<meta property="og:url" content="https://prontobackup.github.io/ajuda/restauracao-vm-queda-conexao/">
+<meta name="theme-color" content="#10243A">
+<link rel="icon" href="/assets/brand/prontobackup-favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","about":"ProntoBackup","dateModified":"2026-12-06","description":"Durante a restauração de uma VM, a Atividade mostra \"aguardando nova tentativa\" com o motivo e a hora da próxima tentativa.","headline":"Restauração de VM com queda de conexão com o host","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ProntoBackup"},"url":"https://prontobackup.github.io/ajuda/restauracao-vm-queda-conexao/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://prontobackup.github.io/","name":"Início","position":1},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/","name":"Ajuda","position":2},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/restauracao-vm-queda-conexao/","name":"Restauração de VM com queda de conexão com o host","position":3}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="ProntoBackup, página inicial">
+      <picture>
+        <source srcset="/assets/brand/prontobackup-logo-escuro.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
+      </picture>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li class="nav-text"><a href="/#valor">Por que usar</a></li>
+        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
+        <li class="nav-text"><a href="/ajuda/" aria-current="page">Ajuda</a></li>
+        <li class="nav-ghost"><a class="btn btn-sm btn-ghost" href="/comecar/?interesse=especialista">Fale com um especialista</a></li>
+        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis 14 dias</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> <span aria-hidden="true">›</span> <a href="/ajuda/">Ajuda</a> <span aria-hidden="true">›</span> <span>Máquinas virtuais</span></nav>
+    <h1>Restauração de VM com queda de conexão com o host</h1>
+    <p class="muted small">Revisado em <time datetime="2026-12-06">06/12/2026</time></p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap narrow">
+    <article class="doc">
+<h2>O que aparece</h2>
+<p>Durante a restauração de uma VM, a Atividade mostra &#34;aguardando nova tentativa&#34; com o motivo e a hora da próxima tentativa.</p>
+<h2>Por que acontece</h2>
+<p>A conexão entre o servidor do ProntoBackup e o host de VMs caiu (rede, firewall, host ocupado). A restauração não começa do zero: espera 30 s, 2 min e 5 min (até 3 novas tentativas), conecta de novo e <strong>envia de novo só o disco que estava em andamento</strong>. Os discos já concluídos ficam guardados.</p>
+<h2>O que fazer</h2>
+<ol>
+<li>Espere: na maioria das vezes a restauração continua sozinha e o resultado diz quantas novas tentativas houve.</li>
+<li>Se as tentativas acabarem, confira a rede entre o servidor e o host e restaure de novo.</li>
+<li>Não tente de novo nos casos em que outra tentativa não resolve: ponto de restauração com disco incompleto (veja &#34;Ponto de restauração de VM incompleto&#34;), falta de privilégio no papel da conta, datastore cheio ou cancelamento.</li>
+</ol>
+<h2>Quando chamar o suporte</h2>
+<ul>
+<li>A conexão cai sempre no mesmo ponto da restauração.</li>
+</ul>
+
+    </article>
+    <aside class="help-box">
+      <h2>Não resolveu?</h2>
+      <p>Abra <strong>Histórico › Ver detalhes</strong> da execução e copie a "Mensagem técnica original". Se preciso, gere o diagnóstico em <strong>Configurações › Diagnóstico</strong> e <a href="/comecar/?interesse=equipe">fale com a nossa equipe</a>. Nunca envie senhas nem chaves de acesso.</p>
+    </aside>
+    
+    <nav class="related" aria-labelledby="rel">
+      <h2 id="rel">Artigos relacionados</h2>
+      <ul><li><a href="/ajuda/acesso-negado/">Acesso negado a arquivos, pastas ou ao host de VMs</a></li><li><a href="/ajuda/execucao-interrompida/">Execução interrompida (cancelada ou serviço desligado)</a></li><li><a href="/ajuda/restauracao-vm-ponto-incompleto/">Ponto de restauração de VM incompleto</a></li></ul>
+    </nav>
+    
+    <p><a href="/ajuda/">← Todos os artigos</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <picture class="foot-mark"><source srcset="/assets/brand/prontobackup-simbolo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="32" height="32"></picture>
+      <p><strong>ProntoBackup</strong><br>Backup simples. Pronto para restaurar.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="/ajuda/">Central de ajuda</a></li>
+      <li><a href="/teste-gratis/">Teste grátis</a></li>
+      <li><a href="https://prontobackup.github.io/atualizacoes/">Versões publicadas</a></li>
+      <li><a href="/comecar/?interesse=equipe">Fale com nossa equipe</a></li>
+      <li><a href="/privacidade/">Privacidade</a></li>
+    </ul>
+    <p class="foot-copy">© 2026 ProntoBackup. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
+

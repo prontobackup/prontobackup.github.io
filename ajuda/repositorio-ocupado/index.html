@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Repositório ocupado por outra tarefa | Ajuda ProntoBackup</title>
+<meta name="description" content="Na Atividade ou no Histórico, uma etapa (retenção, verificação, cópia ou backup) termina como adiada com o aviso &#34;Repositório ocupado por outra tarefa&#34;. N…">
+
+<link rel="canonical" href="https://prontobackup.github.io/ajuda/repositorio-ocupado/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProntoBackup">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Repositório ocupado por outra tarefa | Ajuda ProntoBackup">
+<meta property="og:description" content="Na Atividade ou no Histórico, uma etapa (retenção, verificação, cópia ou backup) termina como adiada com o aviso &#34;Repositório ocupado por outra tarefa&#34;. N…">
+<meta property="og:url" content="https://prontobackup.github.io/ajuda/repositorio-ocupado/">
+<meta name="theme-color" content="#10243A">
+<link rel="icon" href="/assets/brand/prontobackup-favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","about":"ProntoBackup","dateModified":"2026-12-06","description":"Na Atividade ou no Histórico, uma etapa (retenção, verificação, cópia ou backup) termina como adiada com o aviso \"Repositório ocupado por outra tarefa\". N…","headline":"Repositório ocupado por outra tarefa","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ProntoBackup"},"url":"https://prontobackup.github.io/ajuda/repositorio-ocupado/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://prontobackup.github.io/","name":"Início","position":1},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/","name":"Ajuda","position":2},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/repositorio-ocupado/","name":"Repositório ocupado por outra tarefa","position":3}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="ProntoBackup, página inicial">
+      <picture>
+        <source srcset="/assets/brand/prontobackup-logo-escuro.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
+      </picture>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li class="nav-text"><a href="/#valor">Por que usar</a></li>
+        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
+        <li class="nav-text"><a href="/ajuda/" aria-current="page">Ajuda</a></li>
+        <li class="nav-ghost"><a class="btn btn-sm btn-ghost" href="/comecar/?interesse=especialista">Fale com um especialista</a></li>
+        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis 14 dias</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> <span aria-hidden="true">›</span> <a href="/ajuda/">Ajuda</a> <span aria-hidden="true">›</span> <span>Backup</span></nav>
+    <h1>Repositório ocupado por outra tarefa</h1>
+    <p class="muted small">Revisado em <time datetime="2026-12-06">06/12/2026</time></p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap narrow">
+    <article class="doc">
+<h2>O que aparece</h2>
+<p>Na Atividade ou no Histórico, uma etapa (retenção, verificação, cópia ou backup) termina como <strong>adiada</strong> com o aviso &#34;Repositório ocupado por outra tarefa&#34;. No detalhe aparece quem ocupava o repositório, por exemplo &#34;processo 1234 no computador SERVIDOR (usuário SYSTEM) desde 2026-11-27 19:42&#34;.</p>
+<h2>Por que acontece</h2>
+<p>Antes de gravar ou apagar dados, cada tarefa coloca uma <strong>trava</strong> no repositório, para que duas tarefas não mexam nos mesmos dados ao mesmo tempo. Há duas situações:</p>
+<ul>
+<li><strong>Outra tarefa estava realmente rodando</strong> no mesmo repositório (um backup grande, uma cópia ou uma verificação). A etapa espera até 15 minutos; se a outra não terminar, fica para a próxima execução.</li>
+<li><strong>A trava é antiga:</strong> um processo foi encerrado à força (servidor desligado, queda de energia, processo finalizado) e deixou a trava para trás. O ProntoBackup remove sozinho, antes de cada tarefa, as travas deixadas por processos deste servidor que não existem mais.</li>
+</ul>
+<p>Nada é alterado: os backups já gravados continuam válidos.</p>
+<h2>O que fazer</h2>
+<ol>
+<li>Abra <strong>Histórico › Ver detalhes</strong> da etapa adiada e leia a linha &#34;Quem ocupava&#34;.</li>
+<li>Se for uma tarefa do próprio ProntoBackup ainda rodando, não faça nada: a etapa roda na próxima execução. Se acontecer toda noite, afaste os horários dos jobs que usam o mesmo repositório (ex.: cópias depois do fim do backup).</li>
+<li>Se o detalhe disser &#34;Essa trava tinha N dias e não pôde ser removida automaticamente&#34;, a trava foi criada <strong>em outro computador</strong> (outro servidor ProntoBackup ou alguém usando o restic à mão no mesmo destino). Confirme que nenhum outro computador está usando esse repositório.</li>
+<li>Confirmado que ninguém mais usa o repositório, chame o suporte para remover a trava com segurança.</li>
+</ol>
+<h2>Quando chamar o suporte</h2>
+<ul>
+<li>A trava é de outro computador e você confirmou que ele não usa mais o repositório.</li>
+<li>O aviso continua por mais de 2 dias seguidos sem nenhuma tarefa longa rodando.</li>
+</ul>
+
+    </article>
+    <aside class="help-box">
+      <h2>Não resolveu?</h2>
+      <p>Abra <strong>Histórico › Ver detalhes</strong> da execução e copie a "Mensagem técnica original". Se preciso, gere o diagnóstico em <strong>Configurações › Diagnóstico</strong> e <a href="/comecar/?interesse=equipe">fale com a nossa equipe</a>. Nunca envie senhas nem chaves de acesso.</p>
+    </aside>
+    
+    <nav class="related" aria-labelledby="rel">
+      <h2 id="rel">Artigos relacionados</h2>
+      <ul><li><a href="/ajuda/credencial-destino/">Credencial de acesso ao destino recusada ou expirada</a></li><li><a href="/ajuda/erro-nao-identificado/">Erro não identificado</a></li><li><a href="/ajuda/falha-de-rede/">Falha de rede durante a comunicação com o repositório</a></li></ul>
+    </nav>
+    
+    <p><a href="/ajuda/">← Todos os artigos</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <picture class="foot-mark"><source srcset="/assets/brand/prontobackup-simbolo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="32" height="32"></picture>
+      <p><strong>ProntoBackup</strong><br>Backup simples. Pronto para restaurar.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="/ajuda/">Central de ajuda</a></li>
+      <li><a href="/teste-gratis/">Teste grátis</a></li>
+      <li><a href="https://prontobackup.github.io/atualizacoes/">Versões publicadas</a></li>
+      <li><a href="/comecar/?interesse=equipe">Fale com nossa equipe</a></li>
+      <li><a href="/privacidade/">Privacidade</a></li>
+    </ul>
+    <p class="foot-copy">© 2026 ProntoBackup. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
+

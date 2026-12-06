@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Problema de certificado ou conexão segura (TLS) com o destino | Ajuda ProntoBackup</title>
+<meta name="description" content="O backup ou o Testar conexão falha com &#34;Problema de certificado ou conexão segura (TLS)&#34;. A mensagem técnica pode citar x509, certificate ou handshake.">
+
+<link rel="canonical" href="https://prontobackup.github.io/ajuda/certificado-destino/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProntoBackup">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Problema de certificado ou conexão segura (TLS) com o destino | Ajuda ProntoBackup">
+<meta property="og:description" content="O backup ou o Testar conexão falha com &#34;Problema de certificado ou conexão segura (TLS)&#34;. A mensagem técnica pode citar x509, certificate ou handshake.">
+<meta property="og:url" content="https://prontobackup.github.io/ajuda/certificado-destino/">
+<meta name="theme-color" content="#10243A">
+<link rel="icon" href="/assets/brand/prontobackup-favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","about":"ProntoBackup","dateModified":"2026-12-06","description":"O backup ou o Testar conexão falha com \"Problema de certificado ou conexão segura (TLS)\". A mensagem técnica pode citar x509, certificate ou handshake.","headline":"Problema de certificado ou conexão segura (TLS) com o destino","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ProntoBackup"},"url":"https://prontobackup.github.io/ajuda/certificado-destino/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://prontobackup.github.io/","name":"Início","position":1},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/","name":"Ajuda","position":2},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/certificado-destino/","name":"Problema de certificado ou conexão segura (TLS) com o destino","position":3}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="ProntoBackup, página inicial">
+      <picture>
+        <source srcset="/assets/brand/prontobackup-logo-escuro.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
+      </picture>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li class="nav-text"><a href="/#valor">Por que usar</a></li>
+        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
+        <li class="nav-text"><a href="/ajuda/" aria-current="page">Ajuda</a></li>
+        <li class="nav-ghost"><a class="btn btn-sm btn-ghost" href="/comecar/?interesse=especialista">Fale com um especialista</a></li>
+        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis 14 dias</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> <span aria-hidden="true">›</span> <a href="/ajuda/">Ajuda</a> <span aria-hidden="true">›</span> <span>Backup</span></nav>
+    <h1>Problema de certificado ou conexão segura (TLS) com o destino</h1>
+    <p class="muted small">Revisado em <time datetime="2026-12-06">06/12/2026</time></p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap narrow">
+    <article class="doc">
+<h2>O que aparece</h2>
+<p>O backup ou o Testar conexão falha com &#34;Problema de certificado ou conexão segura (TLS)&#34;. A mensagem técnica pode citar <code>x509</code>, <code>certificate</code> ou <code>handshake</code>.</p>
+<h2>Por que acontece</h2>
+<p>A conexão com o destino (nuvem S3, servidor REST ou SFTP) é criptografada e o certificado do destino não foi aceito: está vencido, é de outro nome, foi emitido por uma autoridade que o servidor não conhece, ou a <strong>data e hora do servidor</strong> estão erradas (um relógio atrasado faz um certificado válido parecer &#34;ainda não válido&#34;).</p>
+<h2>O que fazer</h2>
+<ol>
+<li>Confira a data, a hora e o fuso do servidor do ProntoBackup. Corrija se estiverem erradas.</li>
+<li>Confira se o endereço do destino no cadastro do repositório está exatamente como no certificado (ex.: <code>s3.exemplo.com</code>, não o IP).</li>
+<li>Se o destino for seu (NAS ou servidor próprio), confira a validade do certificado dele e renove se venceu.</li>
+<li>Rode <strong>Testar conexão</strong> de novo.</li>
+</ol>
+<h2>Quando chamar o suporte</h2>
+<ul>
+<li>O destino usa certificado de uma autoridade interna da empresa (precisa ser instalada no servidor).</li>
+<li>O problema começou sem nenhuma mudança no destino nem no relógio.</li>
+</ul>
+
+    </article>
+    <aside class="help-box">
+      <h2>Não resolveu?</h2>
+      <p>Abra <strong>Histórico › Ver detalhes</strong> da execução e copie a "Mensagem técnica original". Se preciso, gere o diagnóstico em <strong>Configurações › Diagnóstico</strong> e <a href="/comecar/?interesse=equipe">fale com a nossa equipe</a>. Nunca envie senhas nem chaves de acesso.</p>
+    </aside>
+    
+    <nav class="related" aria-labelledby="rel">
+      <h2 id="rel">Artigos relacionados</h2>
+      <ul><li><a href="/ajuda/credencial-destino/">Credencial de acesso ao destino recusada ou expirada</a></li><li><a href="/ajuda/falha-de-rede/">Falha de rede durante a comunicação com o repositório</a></li><li><a href="/ajuda/repositorio-nao-encontrado/">Repositório não encontrado no destino</a></li></ul>
+    </nav>
+    
+    <p><a href="/ajuda/">← Todos os artigos</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <picture class="foot-mark"><source srcset="/assets/brand/prontobackup-simbolo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="32" height="32"></picture>
+      <p><strong>ProntoBackup</strong><br>Backup simples. Pronto para restaurar.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="/ajuda/">Central de ajuda</a></li>
+      <li><a href="/teste-gratis/">Teste grátis</a></li>
+      <li><a href="https://prontobackup.github.io/atualizacoes/">Versões publicadas</a></li>
+      <li><a href="/comecar/?interesse=equipe">Fale com nossa equipe</a></li>
+      <li><a href="/privacidade/">Privacidade</a></li>
+    </ul>
+    <p class="foot-copy">© 2026 ProntoBackup. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
+

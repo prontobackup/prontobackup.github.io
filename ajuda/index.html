@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Central de ajuda do ProntoBackup</title>
+<meta name="description" content="O que cada aviso do ProntoBackup significa, por que acontece e o que fazer, passo a passo.">
+
+<link rel="canonical" href="https://prontobackup.github.io/ajuda/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProntoBackup">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Central de ajuda do ProntoBackup">
+<meta property="og:description" content="O que cada aviso do ProntoBackup significa, por que acontece e o que fazer, passo a passo.">
+<meta property="og:url" content="https://prontobackup.github.io/ajuda/">
+<meta name="theme-color" content="#10243A">
+<link rel="icon" href="/assets/brand/prontobackup-favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://prontobackup.github.io/","name":"Início","position":1},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/","name":"Ajuda","position":2}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="ProntoBackup, página inicial">
+      <picture>
+        <source srcset="/assets/brand/prontobackup-logo-escuro.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
+      </picture>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li class="nav-text"><a href="/#valor">Por que usar</a></li>
+        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
+        <li class="nav-text"><a href="/ajuda/" aria-current="page">Ajuda</a></li>
+        <li class="nav-ghost"><a class="btn btn-sm btn-ghost" href="/comecar/?interesse=especialista">Fale com um especialista</a></li>
+        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis 14 dias</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> <span aria-hidden="true">›</span> <span>Ajuda</span></nav>
+    <h1>Central de ajuda</h1>
+    <p class="lead">O que cada aviso do ProntoBackup significa, por que acontece e o que fazer, passo a passo. São 24 artigos, os mesmos que aparecem no painel em "Como resolver".</p>
+    <div class="search" role="search">
+      <label for="q" class="sr-only">Procurar na ajuda</label>
+      <input id="q" type="search" placeholder="Procure pelo aviso ou pelo assunto (ex.: repositório ocupado, e-mail, snapshot)" autocomplete="off">
+      <p id="q-status" class="muted small" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div id="results" class="help-list" hidden></div>
+    <div id="groups">
+      
+      <section class="help-group" aria-labelledby="g-backup">
+        <h2 id="g-backup">Backup</h2>
+        <ul class="help-list">
+          <li><a href="/ajuda/acesso-negado/"><strong>Acesso negado a arquivos, pastas ou ao host de VMs</strong><span>O backup termina com aviso ou falha com &#34;Acesso negado a arquivos ou pastas&#34;. No backup de VMs, a mensagem pode citar um privilégio que falta no pape…</span></a></li>
+          <li><a href="/ajuda/credencial-destino/"><strong>Credencial de acesso ao destino recusada ou expirada</strong><span>O backup, a cópia ou o Testar conexão falha com &#34;Credencial de acesso ao destino recusada ou expirada&#34;.</span></a></li>
+          <li><a href="/ajuda/erro-nao-identificado/"><strong>Erro não identificado</strong><span>A tarefa falha com &#34;Erro não identificado&#34;.</span></a></li>
+          <li><a href="/ajuda/execucao-interrompida/"><strong>Execução interrompida (cancelada ou serviço desligado)</strong><span>A tarefa aparece como &#34;Execução interrompida&#34; no Histórico.</span></a></li>
+          <li><a href="/ajuda/falha-de-rede/"><strong>Falha de rede durante a comunicação com o repositório</strong><span>O backup ou a cópia termina com &#34;Falha de rede durante a comunicação com o repositório&#34;. Às vezes a Atividade mostra &#34;aguardando nova tentativa&#34; ante…</span></a></li>
+          <li><a href="/ajuda/servico-fora-do-ar/"><strong>O serviço ficou fora do ar durante a execução</strong><span>Uma execução aparece como falha com &#34;O serviço do ProntoBackup ficou fora do ar durante a execução&#34;. Em Histórico › Disponibilidade do serviço aparec…</span></a></li>
+          <li><a href="/ajuda/origem-nao-existe/"><strong>Pasta ou arquivo de origem não existe</strong><span>O backup termina com aviso ou falha com &#34;Pasta ou arquivo de origem não existe&#34;.</span></a></li>
+          <li><a href="/ajuda/certificado-destino/"><strong>Problema de certificado ou conexão segura (TLS) com o destino</strong><span>O backup ou o Testar conexão falha com &#34;Problema de certificado ou conexão segura (TLS)&#34;. A mensagem técnica pode citar x509, certificate ou handshak…</span></a></li>
+          <li><a href="/ajuda/repositorio-nao-encontrado/"><strong>Repositório não encontrado no destino</strong><span>O backup, a cópia ou o Testar conexão falha com &#34;Repositório não encontrado no destino&#34;.</span></a></li>
+          <li><a href="/ajuda/repositorio-ocupado/"><strong>Repositório ocupado por outra tarefa</strong><span>Na Atividade ou no Histórico, uma etapa (retenção, verificação, cópia ou backup) termina como adiada com o aviso &#34;Repositório ocupado por outra taref…</span></a></li>
+          <li><a href="/ajuda/sem-espaco/"><strong>Sem espaço em disco no destino ou no servidor</strong><span>O backup ou a cópia falha com &#34;Sem espaço em disco&#34;. Antes disso, a Visão geral e o e-mail podem ter avisado que o destino passou de 80%, 90% ou 95%,…</span></a></li>
+          <li><a href="/ajuda/senha-repositorio/"><strong>Senha do repositório incorreta</strong><span>Ao fazer backup, restaurar ou conectar um repositório existente, aparece &#34;Senha do repositório incorreta&#34;. A mensagem técnica pode ter &#34;wrong passwor…</span></a></li>
+          <li><a href="/ajuda/servidor-nao-encontrado/"><strong>Servidor do repositório não encontrado pelo nome (DNS)</strong><span>O backup ou a cópia falha com &#34;Não foi possível encontrar o servidor do repositório pelo nome&#34;. A mensagem técnica costuma ter &#34;no such host&#34;.</span></a></li>
+          
+        </ul>
+      </section>
+      
+      <section class="help-group" aria-labelledby="g-vm">
+        <h2 id="g-vm">Máquinas virtuais</h2>
+        <ul class="help-list">
+          <li><a href="/ajuda/restauracao-vm-ponto-incompleto/"><strong>Ponto de restauração de VM incompleto</strong><span>A restauração de VM para com &#34;o disco … neste ponto de restauração está incompleto … Escolha outro ponto&#34;, ou &#34;backup incompleto&#34;.</span></a></li>
+          <li><a href="/ajuda/restauracao-vm-queda-conexao/"><strong>Restauração de VM com queda de conexão com o host</strong><span>Durante a restauração de uma VM, a Atividade mostra &#34;aguardando nova tentativa&#34; com o motivo e a hora da próxima tentativa.</span></a></li>
+          <li><a href="/ajuda/restauracao-vm-pasta-existe/"><strong>Restauração de VM parada porque a pasta já existe no datastore</strong><span>A restauração de VM para em poucos segundos com &#34;a pasta … já existe no datastore: escolha outro nome para a VM restaurada&#34;.</span></a></li>
+          <li><a href="/ajuda/snapshot-esquecido-vm/"><strong>Snapshot do ProntoBackup esquecido na VM</strong><span>No host de VMs aparece um snapshot com nome começando por &#34;backupFlex&#34; que ficou na VM depois do horário do backup, ou o resultado do backup cita um…</span></a></li>
+          <li><a href="/ajuda/vm-disco-independente/"><strong>VM restaurada sem um disco (disco independente)</strong><span>O resultado da restauração avisa que um ou mais discos &#34;ficaram de fora&#34;, e a VM restaurada liga sem esse disco.</span></a></li>
+          
+        </ul>
+      </section>
+      
+      <section class="help-group" aria-labelledby="g-verificacao">
+        <h2 id="g-verificacao">Verificação</h2>
+        <ul class="help-list">
+          <li><a href="/ajuda/dados-danificados/"><strong>Dado do repositório não confere (possível corrompimento)</strong><span>Uma verificação, um backup ou uma restauração aponta &#34;Dado do repositório não confere (possível corrompimento)&#34;.</span></a></li>
+          
+        </ul>
+      </section>
+      
+      <section class="help-group" aria-labelledby="g-email">
+        <h2 id="g-email">E-mail e avisos</h2>
+        <ul class="help-list">
+          <li><a href="/ajuda/email-nao-chega/"><strong>Relatórios e alertas por e-mail não chegam</strong><span>Os relatórios ou os alertas do ProntoBackup não chegam à caixa de entrada, ou o Enviar e-mail de teste mostra um erro do servidor de e-mail.</span></a></li>
+          
+        </ul>
+      </section>
+      
+      <section class="help-group" aria-labelledby="g-atualizacao">
+        <h2 id="g-atualizacao">Atualização</h2>
+        <ul class="help-list">
+          <li><a href="/ajuda/atualizacao-consulta-falhou/"><strong>Não foi possível consultar se há versão nova</strong><span>Em Configurações › Atualização, a última consulta mostra um erro (ex.: &#34;no such host&#34;, tempo esgotado ou &#34;índice recusado&#34;), e nenhuma versão nova é…</span></a></li>
+          <li><a href="/ajuda/atualizador-parado/"><strong>Serviço ProntoBackup Atualizador não está rodando</strong><span>Em Configurações › Atualização aparece &#34;O serviço ProntoBackup Atualizador não está rodando neste servidor&#34;, e o botão Atualizar fica desligado.</span></a></li>
+          
+        </ul>
+      </section>
+      
+      <section class="help-group" aria-labelledby="g-licenca">
+        <h2 id="g-licenca">Licença</h2>
+        <ul class="help-list">
+          <li><a href="/ajuda/licenca-avaliacao/"><strong>Avaliação terminou ou licença vencida (modo limitado)</strong><span>O painel avisa que a avaliação terminou ou que a licença venceu, e só o primeiro job e o primeiro repositório continuam fazendo backup. Os outros apa…</span></a></li>
+          
+        </ul>
+      </section>
+      
+      <section class="help-group" aria-labelledby="g-painel">
+        <h2 id="g-painel">Painel</h2>
+        <ul class="help-list">
+          <li><a href="/ajuda/painel-certificado-navegador/"><strong>Painel mostra &#34;Servidor inacessível&#34; ou aviso de certificado no navegador</strong><span>Ao abrir o painel, o navegador diz &#34;Sua conexão não é particular&#34; ou o painel mostra o escudo vermelho &#34;Servidor do backup inacessível&#34;, mesmo com o…</span></a></li>
+          
+        </ul>
+      </section>
+      
+    </div>
+  </div>
+</section>
+<script type="application/json" id="help-index">[{"ID":"acesso-negado","Title":"Acesso negado a arquivos, pastas ou ao host de VMs","Summary":"O backup termina com aviso ou falha com \"Acesso negado a arquivos ou pastas\". No backup de VMs, a mensagem pode citar um privilégio que falta no pape…","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["permissão","acesso negado","access denied","permission denied","papel","privilégio","compartilhamento","SMB"]},{"ID":"credencial-destino","Title":"Credencial de acesso ao destino recusada ou expirada","Summary":"O backup, a cópia ou o Testar conexão falha com \"Credencial de acesso ao destino recusada ou expirada\".","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["credencial","chave de acesso","access key","secret","403","AccessDenied","expirada","SFTP","S3"]},{"ID":"erro-nao-identificado","Title":"Erro não identificado","Summary":"A tarefa falha com \"Erro não identificado\".","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["erro","desconhecido","não identificado","mensagem técnica"]},{"ID":"execucao-interrompida","Title":"Execução interrompida (cancelada ou serviço desligado)","Summary":"A tarefa aparece como \"Execução interrompida\" no Histórico.","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["interrompida","cancelado","cancelada","desligado","reiniciado","signal","killed"]},{"ID":"falha-de-rede","Title":"Falha de rede durante a comunicação com o repositório","Summary":"O backup ou a cópia termina com \"Falha de rede durante a comunicação com o repositório\". Às vezes a Atividade mostra \"aguardando nova tentativa\" ante…","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["rede","conexão","timeout","recusada","connection reset","internet","VPN","queda"]},{"ID":"servico-fora-do-ar","Title":"O serviço ficou fora do ar durante a execução","Summary":"Uma execução aparece como falha com \"O serviço do ProntoBackup ficou fora do ar durante a execução\". Em Histórico › Disponibilidade do serviço aparec…","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["fora do ar","serviço parado","desligado","reiniciado","queda de energia","travou"]},{"ID":"origem-nao-existe","Title":"Pasta ou arquivo de origem não existe","Summary":"O backup termina com aviso ou falha com \"Pasta ou arquivo de origem não existe\".","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["origem","não existe","no such file","not found","caminho","renomeada","desconectado"]},{"ID":"certificado-destino","Title":"Problema de certificado ou conexão segura (TLS) com o destino","Summary":"O backup ou o Testar conexão falha com \"Problema de certificado ou conexão segura (TLS)\". A mensagem técnica pode citar x509, certificate ou handshak…","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["certificado","TLS","SSL","x509","handshake","data","hora","expirado"]},{"ID":"repositorio-nao-encontrado","Title":"Repositório não encontrado no destino","Summary":"O backup, a cópia ou o Testar conexão falha com \"Repositório não encontrado no destino\".","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["não encontrado","does not exist","config","caminho","bucket","pasta","unable to open"]},{"ID":"repositorio-ocupado","Title":"Repositório ocupado por outra tarefa","Summary":"Na Atividade ou no Histórico, uma etapa (retenção, verificação, cópia ou backup) termina como adiada com o aviso \"Repositório ocupado por outra taref…","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["trava","travado","lock","locked","ocupado","adiado","PID","unlock"]},{"ID":"sem-espaco","Title":"Sem espaço em disco no destino ou no servidor","Summary":"O backup ou a cópia falha com \"Sem espaço em disco\". Antes disso, a Visão geral e o e-mail podem ter avisado que o destino passou de 80%, 90% ou 95%,…","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["espaço","disco cheio","no space left","quota","cota","cache","lotação"]},{"ID":"senha-repositorio","Title":"Senha do repositório incorreta","Summary":"Ao fazer backup, restaurar ou conectar um repositório existente, aparece \"Senha do repositório incorreta\". A mensagem técnica pode ter \"wrong passwor…","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["senha","password","wrong password","chave","kit de recuperação","no key found"]},{"ID":"servidor-nao-encontrado","Title":"Servidor do repositório não encontrado pelo nome (DNS)","Summary":"O backup ou a cópia falha com \"Não foi possível encontrar o servidor do repositório pelo nome\". A mensagem técnica costuma ter \"no such host\".","Area":"backup","AreaLabel":"Backup","Reviewed":"2026-12-06","Keywords":["DNS","nome","no such host","resolver","endereço","hostname"]},{"ID":"restauracao-vm-ponto-incompleto","Title":"Ponto de restauração de VM incompleto","Summary":"A restauração de VM para com \"o disco … neste ponto de restauração está incompleto … Escolha outro ponto\", ou \"backup incompleto\".","Area":"vm","AreaLabel":"Máquinas virtuais","Reviewed":"2026-12-06","Keywords":["incompleto","backup incompleto","leitura incompleta","disco","capacidade","outro ponto"]},{"ID":"restauracao-vm-queda-conexao","Title":"Restauração de VM com queda de conexão com o host","Summary":"Durante a restauração de uma VM, a Atividade mostra \"aguardando nova tentativa\" com o motivo e a hora da próxima tentativa.","Area":"vm","AreaLabel":"Máquinas virtuais","Reviewed":"2026-12-06","Keywords":["queda","conexão","nova tentativa","aguardando","pipe has been ended","restauração de VM","ESXi"]},{"ID":"restauracao-vm-pasta-existe","Title":"Restauração de VM parada porque a pasta já existe no datastore","Summary":"A restauração de VM para em poucos segundos com \"a pasta … já existe no datastore: escolha outro nome para a VM restaurada\".","Area":"vm","AreaLabel":"Máquinas virtuais","Reviewed":"2026-12-06","Keywords":["já existe","already exists","pasta","datastore","nome","restauração de VM"]},{"ID":"snapshot-esquecido-vm","Title":"Snapshot do ProntoBackup esquecido na VM","Summary":"No host de VMs aparece um snapshot com nome começando por \"backupFlex\" que ficou na VM depois do horário do backup, ou o resultado do backup cita um…","Area":"vm","AreaLabel":"Máquinas virtuais","Reviewed":"2026-12-06","Keywords":["snapshot","esquecido","delta","consolidar","consolidação","000001.vmdk","interrompido"]},{"ID":"vm-disco-independente","Title":"VM restaurada sem um disco (disco independente)","Summary":"O resultado da restauração avisa que um ou mais discos \"ficaram de fora\", e a VM restaurada liga sem esse disco.","Area":"vm","AreaLabel":"Máquinas virtuais","Reviewed":"2026-12-06","Keywords":["independente","independent","disco de fora","não restaurado","arquivo não encontrado"]},{"ID":"dados-danificados","Title":"Dado do repositório não confere (possível corrompimento)","Summary":"Uma verificação, um backup ou uma restauração aponta \"Dado do repositório não confere (possível corrompimento)\".","Area":"verificacao","AreaLabel":"Verificação","Reviewed":"2026-12-06","Keywords":["corrompido","danificado","checksum","hash","verificação","pack","ciphertext","integridade"]},{"ID":"email-nao-chega","Title":"Relatórios e alertas por e-mail não chegam","Summary":"Os relatórios ou os alertas do ProntoBackup não chegam à caixa de entrada, ou o Enviar e-mail de teste mostra um erro do servidor de e-mail.","Area":"email","AreaLabel":"E-mail e avisos","Reviewed":"2026-12-06","Keywords":["e-mail","email","SMTP","451","535","autenticação","relatório","alerta","spam","não chega"]},{"ID":"atualizacao-consulta-falhou","Title":"Não foi possível consultar se há versão nova","Summary":"Em Configurações › Atualização, a última consulta mostra um erro (ex.: \"no such host\", tempo esgotado ou \"índice recusado\"), e nenhuma versão nova é…","Area":"atualizacao","AreaLabel":"Atualização","Reviewed":"2026-12-06","Keywords":["atualização","consulta","no such host","verificar agora","rede isolada","proxy","índice","assinatura"]},{"ID":"atualizador-parado","Title":"Serviço ProntoBackup Atualizador não está rodando","Summary":"Em Configurações › Atualização aparece \"O serviço ProntoBackup Atualizador não está rodando neste servidor\", e o botão Atualizar fica desligado.","Area":"atualizacao","AreaLabel":"Atualização","Reviewed":"2026-12-06","Keywords":["atualizador","updater","atualização","não está rodando","instalar","serviço"]},{"ID":"licenca-avaliacao","Title":"Avaliação terminou ou licença vencida (modo limitado)","Summary":"O painel avisa que a avaliação terminou ou que a licença venceu, e só o primeiro job e o primeiro repositório continuam fazendo backup. Os outros apa…","Area":"licenca","AreaLabel":"Licença","Reviewed":"2026-12-06","Keywords":["licença","avaliação","trial","vencida","modo limitado","pausado","renovar","relógio"]},{"ID":"painel-certificado-navegador","Title":"Painel mostra \"Servidor inacessível\" ou aviso de certificado no navegador","Summary":"Ao abrir o painel, o navegador diz \"Sua conexão não é particular\" ou o painel mostra o escudo vermelho \"Servidor do backup inacessível\", mesmo com o…","Area":"painel","AreaLabel":"Painel","Reviewed":"2026-12-06","Keywords":["certificado","navegador","não é seguro","inacessível","HTTPS","autoassinado","Edge","Chrome","conexão não particular"]}]</script>
+<script src="/assets/ajuda.js" defer data-root="/"></script>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <picture class="foot-mark"><source srcset="/assets/brand/prontobackup-simbolo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="32" height="32"></picture>
+      <p><strong>ProntoBackup</strong><br>Backup simples. Pronto para restaurar.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="/ajuda/">Central de ajuda</a></li>
+      <li><a href="/teste-gratis/">Teste grátis</a></li>
+      <li><a href="https://prontobackup.github.io/atualizacoes/">Versões publicadas</a></li>
+      <li><a href="/comecar/?interesse=equipe">Fale com nossa equipe</a></li>
+      <li><a href="/privacidade/">Privacidade</a></li>
+    </ul>
+    <p class="foot-copy">© 2026 ProntoBackup. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
+

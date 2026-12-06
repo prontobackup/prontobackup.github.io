@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ProntoBackup: backup simples, pronto para restaurar</title>
+<meta name="description" content="Backup de VMware ESXi, NAS, compartilhamentos e arquivos, com criptografia, cópias automáticas fora da empresa e painel em português.">
+
+<link rel="canonical" href="https://prontobackup.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProntoBackup">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="ProntoBackup: backup simples, pronto para restaurar">
+<meta property="og:description" content="Backup de VMware ESXi, NAS, compartilhamentos e arquivos, com criptografia, cópias automáticas fora da empresa e painel em português.">
+<meta property="og:url" content="https://prontobackup.github.io/">
+<meta name="theme-color" content="#10243A">
+<link rel="icon" href="/assets/brand/prontobackup-favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","logo":"https://prontobackup.github.io/assets/brand/prontobackup-simbolo.svg","name":"ProntoBackup","slogan":"Backup simples. Pronto para restaurar.","url":"https://prontobackup.github.io/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","applicationCategory":"UtilitiesApplication","description":"Backup de VMware ESXi, NAS, compartilhamentos e arquivos, com criptografia, cópias automáticas e painel em português.","inLanguage":"pt-BR","name":"ProntoBackup","offers":{"@type":"Offer","description":"Avaliação completa por 14 dias","price":"0","priceCurrency":"BRL"},"operatingSystem":"Windows, Linux","url":"https://prontobackup.github.io/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Backup é ter cópias dos dados em pontos no tempo. Recuperação de desastres é o plano para colocar a operação de volta no ar depois de um incidente grave: o que volta primeiro, em quanto tempo, onde e quem faz o quê. O backup é a matéria-prima. O ProntoBackup cuida dos dois: dos backups e do roteiro de recuperação testado."},"name":"Qual a diferença entre backup e recuperação de desastres (DR)?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"RPO é quanto de dados a empresa aceita perder, medido em tempo: com backup diário, até 24 horas. RTO é quanto tempo a operação aguenta ficar parada até voltar. No ProntoBackup, cada job tem o seu RPO, e o painel avisa quando ele não é cumprido."},"name":"O que são RTO e RPO?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Sim. O ProntoBackup é instalado num servidor da sua empresa e protege pastas, compartilhamentos de rede e máquinas virtuais VMware ESXi. Os backups podem ficar só na sua rede, só na nuvem ou nos dois; o recomendado é os dois."},"name":"Funciona dentro da empresa, sem depender da nuvem?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Onde você escolher: pasta local, NAS ou compartilhamento de rede, servidor SFTP ou REST e nuvem compatível com Amazon S3. Depois de cada backup, o ProntoBackup faz sozinho as cópias para os outros destinos."},"name":"Onde os backups podem ficar guardados?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Todo backup é criptografado antes de sair do servidor, as cópias vão automaticamente para outro local e o histórico de pontos de restauração permite voltar a um estado anterior ao ataque. O acesso ao painel tem duplo fator e registro de auditoria. Em breve: cópia imutável, que não pode ser apagada nem por quem tomar o servidor de backup, e alerta de suspeita de ransomware nos arquivos protegidos. O ProntoBackup não substitui o antivírus: ele garante que haja de onde voltar."},"name":"Como o ProntoBackup ajuda contra ransomware?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"O primeiro backup copia tudo; os seguintes leem só o que mudou e guardam apenas os blocos novos. Cada ponto de restauração é completo por si só: não depende de uma cadeia de incrementais, e apagar um ponto antigo não estraga os mais novos."},"name":"Que tipos de backup ele faz?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Com verificação de integridade agendada, que confere os dados guardados, e com restaurações de teste. Máquinas virtuais podem ser restauradas como VM nova e isolada, sem conflito com a produção. Em breve: teste automático de restauração com o tempo medido."},"name":"Como sei que o backup vai funcionar na hora de restaurar?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Não. A configuração é feita por um painel web em português, e a central de ajuda explica cada aviso. Se preferir, a nossa equipe projeta, implanta e acompanha para você."},"name":"Preciso de um especialista em backup para usar?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Sim. Sem licença, o ProntoBackup libera todos os recursos por 14 dias. Depois, continua fazendo backup do primeiro job no primeiro repositório; os outros ficam pausados, nada é apagado e as restaurações continuam liberadas."},"name":"Posso testar antes de contratar?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Ajuda nos requisitos de segurança: criptografia dos backups, controle de acesso com perfis e duplo fator, auditoria, retenção configurável e cópias em locais escolhidos pela empresa, inclusive só no Brasil. A conformidade depende também dos processos de cada empresa. O ProntoBackup não tem certificação setorial específica."},"name":"O ProntoBackup ajuda a cumprir a LGPD?"}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="ProntoBackup, página inicial">
+      <picture>
+        <source srcset="/assets/brand/prontobackup-logo-escuro.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
+      </picture>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li class="nav-text"><a href="/#valor">Por que usar</a></li>
+        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
+        <li class="nav-text"><a href="/ajuda/">Ajuda</a></li>
+        <li class="nav-ghost"><a class="btn btn-sm btn-ghost" href="/comecar/?interesse=especialista">Fale com um especialista</a></li>
+        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis 14 dias</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow">Backup simples. Pronto para restaurar.</p>
+      <h1>Seus backups em dia, sem você precisar ficar vigiando.</h1>
+      <p class="lead">O ProntoBackup faz os backups sozinho, guarda cópias fora da empresa e mostra numa única tela o que importa: o que rodou, o que falhou, quanto espaço resta e se cada sistema está dentro do prazo combinado. Você só age quando ele avisa.</p>
+      <div class="cta">
+        <a class="btn" href="/comecar/?interesse=teste">Teste grátis por 14 dias</a>
+        <a class="btn btn-ghost" href="/comecar/?interesse=especialista">Fale com um especialista</a>
+      </div>
+      <p class="muted small cta-note">Sem cartão. Todos os recursos liberados no teste. Painel e atendimento em português.</p>
+    </div>
+    
+<figure class="mock" aria-label="Exemplo da visão geral do painel, com dados fictícios">
+  <div class="mock-bar"><span></span><span></span><span></span><em>Visão geral</em></div>
+  <div class="mock-body">
+    <div class="mock-stats">
+      <div class="mock-stat t-ok"><span>Jobs em dia</span><strong>12 de 12</strong><small>dentro do RPO</small></div>
+      <div class="mock-stat t-ok"><span>Último backup</span><strong>há 2 h</strong><small>File server: sucesso</small></div>
+      <div class="mock-stat t-warn"><span>Espaço do NAS</span><strong>62%</strong><small>enche em cerca de 5 meses</small></div>
+      <div class="mock-stat t-neutral"><span>Próximo agendado</span><strong>hoje, 22:00</strong><small>VMs de produção</small></div>
+      
+    </div>
+    <ul class="mock-runs">
+      <li><i class="dot t-ok" aria-hidden="true"></i><span>VMs de produção</span><small>ontem, 22:00</small><b class="t-ok">Sucesso</b></li>
+      <li><i class="dot t-ok" aria-hidden="true"></i><span>File server</span><small>hoje, 12:00</small><b class="t-ok">Sucesso</b></li>
+      <li><i class="dot t-ok" aria-hidden="true"></i><span>Cópia para a nuvem</span><small>hoje, 12:40</small><b class="t-ok">Sucesso</b></li>
+      <li><i class="dot t-warn" aria-hidden="true"></i><span>Pastas do financeiro</span><small>hoje, 13:00</small><b class="t-warn">Aviso: 1 arquivo em uso</b></li>
+      
+    </ul>
+  </div>
+  <figcaption>Exemplo da tela inicial do painel, com dados fictícios.</figcaption>
+</figure>
+
+  </div>
+</section>
+
+<section class="facts" aria-label="Em números">
+  <div class="wrap facts-in">
+    <div class="fact"><strong>1 tela</strong><span>com a situação de todos os backups</span></div>
+    <div class="fact"><strong>Alerta</strong><span>por e-mail só quando algo precisa de você</span></div>
+    <div class="fact"><strong>AES-256</strong><span>criptografia antes de sair do servidor</span></div>
+    <div class="fact"><strong>14 dias</strong><span>de teste com todos os recursos</span></div>
+    
+  </div>
+</section>
+
+<section id="valor" class="band" aria-labelledby="val">
+  <div class="wrap">
+    <p class="eyebrow">O que muda na sua rotina</p>
+    <h2 id="val">Menos tempo monitorando. Mais certeza de que dá para restaurar.</h2>
+    <div class="grid g2">
+      <article class="card value"><h3>Saiba em segundos se está tudo protegido</h3><p>O painel mostra o que rodou, o que falhou, o próximo agendamento e se cada sistema está dentro do RPO. Sem abrir log, sem conferir pasta por pasta.</p></article>
+      <article class="card value"><h3>Menos tempo vigiando, mais tempo resolvendo</h3><p>O ProntoBackup trabalha sozinho e só chama a sua atenção quando algo precisa de você: falha, aviso, destino sem conexão ou espaço acabando.</p></article>
+      <article class="card value"><h3>Problemas antes de virar incidente</h3><p>Previsão de quando cada destino vai encher, verificação de integridade agendada e aviso de RPO estourado. Você age antes de perder um backup.</p></article>
+      <article class="card value"><h3>Prova para a diretoria e a auditoria</h3><p>Relatório em PDF de cada backup, histórico completo e registro de quem fez o quê no sistema.</p></article>
+      
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt" aria-labelledby="antes">
+  <div class="wrap">
+    <h2 id="antes">Do jeito antigo ao ProntoBackup</h2>
+    <div class="compare">
+      <div class="compare-col">
+        <h3>Sem uma tela única</h3>
+        <ul class="x-list">
+          <li>Conferir servidor por servidor, toda manhã.</li>
+          <li>Descobrir que o backup falhou só quando precisa restaurar.</li>
+          <li>Disco do destino enche sem ninguém perceber.</li>
+          <li>Nenhuma prova do que foi feito para mostrar à diretoria.</li>
+        </ul>
+      </div>
+      <div class="compare-col good">
+        <h3>Com o ProntoBackup</h3>
+        <ul class="ok-list">
+          <li>Uma visão geral com todos os jobs, no navegador ou no Modo TV.</li>
+          <li>Alerta por e-mail na falha, no aviso e quando o destino perde a conexão.</li>
+          <li>Previsão de quando cada destino vai encher, com aviso em 80, 90 e 95%.</li>
+          <li>Relatório em PDF de cada backup e auditoria de quem fez o quê.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cta center">
+      <a class="btn" href="/comecar/?interesse=teste">Teste grátis por 14 dias</a>
+      <a class="btn btn-ghost" href="/comecar/?interesse=equipe">Fale com nossa equipe</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="quem">
+  <div class="wrap">
+    <h2 id="quem">Para quem é</h2>
+    <div class="grid g3">
+      <article class="card"><h3>Equipe de TI interna</h3><p>Uma tela para acompanhar todos os servidores e VMs, com Modo TV para a sala de monitoramento.</p></article>
+      <article class="card"><h3>Gestores</h3><p>Relatórios e alertas claros, sem precisar entender de backup para saber se a empresa está protegida.</p></article>
+      <article class="card"><h3>Prestadores de serviço de TI</h3><p>Proteja os ambientes dos clientes com um produto em português e suporte de quem usa no dia a dia.</p></article>
+      
+    </div>
+  </div>
+</section>
+
+<section id="recursos" class="band band-alt" aria-labelledby="rec">
+  <div class="wrap">
+    <h2 id="rec">O que ele faz hoje</h2>
+    <div class="grid g3">
+      <article class="card feat"><h3>Backup incremental para sempre</h3><p>Depois do primeiro, cada backup lê só o que mudou e grava só blocos novos, com deduplicação e compressão.</p></article>
+      <article class="card feat"><h3>Criptografia em todos os destinos</h3><p>Os dados saem do servidor já criptografados (AES-256). Sem a chave do repositório, ninguém lê o backup.</p></article>
+      <article class="card feat"><h3>Máquinas virtuais VMware ESXi</h3><p>Backup da VM inteira com o sistema congelado pelo VMware Tools e restauração como VM nova, isolada da rede de produção.</p></article>
+      <article class="card feat"><h3>Cópias automáticas (3-2-1)</h3><p>Depois de cada backup, cópias para outros destinos: NAS, outro prédio ou nuvem compatível com S3, com retenção própria.</p></article>
+      <article class="card feat"><h3>Retenção com simulação</h3><p>Defina quantos pontos manter e veja o que será removido antes de aplicar.</p></article>
+      <article class="card feat"><h3>Restauração do que precisar</h3><p>Arquivos escolhidos, pastas ou tudo, do backup principal ou de qualquer cópia.</p></article>
+      <article class="card feat"><h3>Verificação agendada</h3><p>Confere a integridade dos dados guardados e avisa se algo não bate.</p></article>
+      <article class="card feat"><h3>Painel, Modo TV e alertas</h3><p>Situação ao vivo no navegador, tela para a sala de monitoramento, relatório em PDF e alertas por e-mail.</p></article>
+      <article class="card feat"><h3>Acesso controlado</h3><p>Login local ou Active Directory, perfis com escopo, duplo fator e auditoria de tudo o que cada pessoa fez.</p></article>
+      <article class="card feat"><h3>Kit de recuperação</h3><p>Perdeu o servidor? Instale de novo e reconecte os backups com o kit guardado fora dele.</p></article>
+      <article class="card feat"><h3>Espaço sob controle</h3><p>Ocupação de cada destino com aviso em 80, 90 e 95% e previsão de quando ele vai encher.</p></article>
+      <article class="card feat"><h3>Atualização assinada</h3><p>Versões novas avisadas no painel, instaladas com um clique e conferidas pela assinatura; se a nova não responder, volta sozinha para a anterior.</p></article>
+      
+    </div>
+    <div class="soon">
+      <h3>Em breve</h3>
+      <ul><li>Cópia imutável contra ransomware</li><li>Alerta de suspeita de ransomware</li><li>Teste automático de restauração com tempo medido</li><li>Avisos pelo Telegram e WhatsApp</li><li>Agente para servidores com arquivos abertos</li><li>Proxmox, Hyper-V e bancos de dados</li><li>Portal e aplicativo para acompanhar de fora da empresa</li></ul>
+      <p class="muted">Só listamos como pronto o que o software já faz. O restante aparece aqui até ficar pronto.</p>
+    </div>
+  </div>
+</section>
+
+<section id="como-trabalhamos" class="band" aria-labelledby="como">
+  <div class="wrap">
+    <h2 id="como">Do planejamento à restauração</h2>
+    <p class="lead narrow">Além do software, a nossa equipe pode projetar, implantar e acompanhar a sua estratégia de backup, com prazos de recuperação definidos e restauração testada antes de você precisar dela.</p>
+    <ol class="steps">
+      <li><h3>Levantamento</h3><p>O que proteger, onde está, quanto cresce e qual o impacto de parar.</p></li>
+      <li><h3>Desenho</h3><p>RTO e RPO por sistema e a regra 3-2-1: uma cópia local para restaurar rápido e pelo menos uma fora da empresa.</p></li>
+      <li><h3>Implantação</h3><p>Contas de serviço com o mínimo de permissões, criptografia e kits de recuperação guardados fora do servidor.</p></li>
+      <li><h3>Documentação</h3><p>Inventário, roteiro de desastre e passo a passo de restauração.</p></li>
+      <li><h3>Teste de restauração</h3><p>Antes de dar o projeto por entregue, com VMs restauradas isoladas da produção.</p></li>
+      <li><h3>Acompanhamento</h3><p>Alertas, relatórios e revisão periódica.</p></li>
+      
+    </ol>
+  </div>
+</section>
+
+<section id="perguntas" class="band band-alt" aria-labelledby="faq">
+  <div class="wrap narrow">
+    <h2 id="faq">Perguntas frequentes</h2>
+    <details class="faq"><summary>Qual a diferença entre backup e recuperação de desastres (DR)?</summary><p>Backup é ter cópias dos dados em pontos no tempo. Recuperação de desastres é o plano para colocar a operação de volta no ar depois de um incidente grave: o que volta primeiro, em quanto tempo, onde e quem faz o quê.</p><p>O backup é a matéria-prima. O ProntoBackup cuida dos dois: dos backups e do roteiro de recuperação testado.</p></details>
+    <details class="faq"><summary>O que são RTO e RPO?</summary><p>RPO é quanto de dados a empresa aceita perder, medido em tempo: com backup diário, até 24 horas. RTO é quanto tempo a operação aguenta ficar parada até voltar.</p><p>No ProntoBackup, cada job tem o seu RPO, e o painel avisa quando ele não é cumprido.</p></details>
+    <details class="faq"><summary>Funciona dentro da empresa, sem depender da nuvem?</summary><p>Sim. O ProntoBackup é instalado num servidor da sua empresa e protege pastas, compartilhamentos de rede e máquinas virtuais VMware ESXi. Os backups podem ficar só na sua rede, só na nuvem ou nos dois; o recomendado é os dois.</p></details>
+    <details class="faq"><summary>Onde os backups podem ficar guardados?</summary><p>Onde você escolher: pasta local, NAS ou compartilhamento de rede, servidor SFTP ou REST e nuvem compatível com Amazon S3. Depois de cada backup, o ProntoBackup faz sozinho as cópias para os outros destinos.</p></details>
+    <details class="faq"><summary>Como o ProntoBackup ajuda contra ransomware?</summary><p>Todo backup é criptografado antes de sair do servidor, as cópias vão automaticamente para outro local e o histórico de pontos de restauração permite voltar a um estado anterior ao ataque. O acesso ao painel tem duplo fator e registro de auditoria.</p><p>Em breve: cópia imutável, que não pode ser apagada nem por quem tomar o servidor de backup, e alerta de suspeita de ransomware nos arquivos protegidos. O ProntoBackup não substitui o antivírus: ele garante que haja de onde voltar.</p></details>
+    <details class="faq"><summary>Que tipos de backup ele faz?</summary><p>O primeiro backup copia tudo; os seguintes leem só o que mudou e guardam apenas os blocos novos. Cada ponto de restauração é completo por si só: não depende de uma cadeia de incrementais, e apagar um ponto antigo não estraga os mais novos.</p></details>
+    <details class="faq"><summary>Como sei que o backup vai funcionar na hora de restaurar?</summary><p>Com verificação de integridade agendada, que confere os dados guardados, e com restaurações de teste. Máquinas virtuais podem ser restauradas como VM nova e isolada, sem conflito com a produção.</p><p>Em breve: teste automático de restauração com o tempo medido.</p></details>
+    <details class="faq"><summary>Preciso de um especialista em backup para usar?</summary><p>Não. A configuração é feita por um painel web em português, e a central de ajuda explica cada aviso. Se preferir, a nossa equipe projeta, implanta e acompanha para você.</p></details>
+    <details class="faq"><summary>Posso testar antes de contratar?</summary><p>Sim. Sem licença, o ProntoBackup libera todos os recursos por 14 dias. Depois, continua fazendo backup do primeiro job no primeiro repositório; os outros ficam pausados, nada é apagado e as restaurações continuam liberadas.</p></details>
+    <details class="faq"><summary>O ProntoBackup ajuda a cumprir a LGPD?</summary><p>Ajuda nos requisitos de segurança: criptografia dos backups, controle de acesso com perfis e duplo fator, auditoria, retenção configurável e cópias em locais escolhidos pela empresa, inclusive só no Brasil.</p><p>A conformidade depende também dos processos de cada empresa. O ProntoBackup não tem certificação setorial específica.</p></details>
+    
+    <p class="muted">Procurando como resolver um aviso do painel? Veja a <a href="/ajuda/">central de ajuda</a>.</p>
+  </div>
+</section>
+
+<section id="contato" class="band contact" aria-labelledby="cont">
+  <div class="wrap narrow center">
+    <h2 id="cont">Vamos proteger os dados da sua empresa?</h2>
+    <p class="lead">Teste grátis por 14 dias ou converse com um especialista sobre o seu ambiente.</p>
+    <div class="cta center">
+      <a class="btn" href="/comecar/?interesse=teste">Teste grátis por 14 dias</a>
+      <a class="btn btn-ghost" href="/comecar/?interesse=especialista">Fale com um especialista</a>
+      <a class="btn btn-ghost" href="/comecar/?interesse=equipe">Fale com nossa equipe</a>
+    </div>
+    
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <picture class="foot-mark"><source srcset="/assets/brand/prontobackup-simbolo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="32" height="32"></picture>
+      <p><strong>ProntoBackup</strong><br>Backup simples. Pronto para restaurar.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="/ajuda/">Central de ajuda</a></li>
+      <li><a href="/teste-gratis/">Teste grátis</a></li>
+      <li><a href="https://prontobackup.github.io/atualizacoes/">Versões publicadas</a></li>
+      <li><a href="/comecar/?interesse=equipe">Fale com nossa equipe</a></li>
+      <li><a href="/privacidade/">Privacidade</a></li>
+    </ul>
+    <p class="foot-copy">© 2026 ProntoBackup. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
+

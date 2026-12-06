@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Senha do repositório incorreta | Ajuda ProntoBackup</title>
+<meta name="description" content="Ao fazer backup, restaurar ou conectar um repositório existente, aparece &#34;Senha do repositório incorreta&#34;. A mensagem técnica pode ter &#34;wrong password or…">
+
+<link rel="canonical" href="https://prontobackup.github.io/ajuda/senha-repositorio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProntoBackup">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Senha do repositório incorreta | Ajuda ProntoBackup">
+<meta property="og:description" content="Ao fazer backup, restaurar ou conectar um repositório existente, aparece &#34;Senha do repositório incorreta&#34;. A mensagem técnica pode ter &#34;wrong password or…">
+<meta property="og:url" content="https://prontobackup.github.io/ajuda/senha-repositorio/">
+<meta name="theme-color" content="#10243A">
+<link rel="icon" href="/assets/brand/prontobackup-favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","about":"ProntoBackup","dateModified":"2026-12-06","description":"Ao fazer backup, restaurar ou conectar um repositório existente, aparece \"Senha do repositório incorreta\". A mensagem técnica pode ter \"wrong password or…","headline":"Senha do repositório incorreta","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ProntoBackup"},"url":"https://prontobackup.github.io/ajuda/senha-repositorio/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://prontobackup.github.io/","name":"Início","position":1},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/","name":"Ajuda","position":2},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/senha-repositorio/","name":"Senha do repositório incorreta","position":3}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="ProntoBackup, página inicial">
+      <picture>
+        <source srcset="/assets/brand/prontobackup-logo-escuro.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
+      </picture>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li class="nav-text"><a href="/#valor">Por que usar</a></li>
+        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
+        <li class="nav-text"><a href="/ajuda/" aria-current="page">Ajuda</a></li>
+        <li class="nav-ghost"><a class="btn btn-sm btn-ghost" href="/comecar/?interesse=especialista">Fale com um especialista</a></li>
+        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis 14 dias</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> <span aria-hidden="true">›</span> <a href="/ajuda/">Ajuda</a> <span aria-hidden="true">›</span> <span>Backup</span></nav>
+    <h1>Senha do repositório incorreta</h1>
+    <p class="muted small">Revisado em <time datetime="2026-12-06">06/12/2026</time></p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap narrow">
+    <article class="doc">
+<h2>O que aparece</h2>
+<p>Ao fazer backup, restaurar ou conectar um repositório existente, aparece &#34;Senha do repositório incorreta&#34;. A mensagem técnica pode ter &#34;wrong password or no key found&#34;.</p>
+<h2>Por que acontece</h2>
+<p>Todo repositório é <strong>criptografado</strong> com a senha definida na criação. Sem a senha correta não é possível ler nem gravar. Acontece quando o repositório foi cadastrado de novo com outra senha, ou quando o caminho aponta para um repositório diferente (de outro servidor, por exemplo).</p>
+<h2>O que fazer</h2>
+<ol>
+<li>Pegue o <strong>kit de recuperação</strong> gerado na criação do repositório (PDF ou papel guardado em local seguro). A senha certa está nele.</li>
+<li>Em <strong>Repositórios › Editar</strong>, digite a senha do kit e salve.</li>
+<li>Confira se o caminho do repositório é mesmo o esperado (mesma pasta, mesmo bucket).</li>
+<li>Rode <strong>Testar conexão</strong>.</li>
+</ol>
+<h2>Quando chamar o suporte</h2>
+<ul>
+<li>Você não encontra o kit de recuperação. Atenção: <strong>ninguém</strong>, nem o suporte do ProntoBackup, consegue recuperar a senha de um repositório. Sem ela, os backups daquele repositório não podem ser lidos. O suporte ajuda a criar um repositório novo e a começar um novo histórico.</li>
+</ul>
+
+    </article>
+    <aside class="help-box">
+      <h2>Não resolveu?</h2>
+      <p>Abra <strong>Histórico › Ver detalhes</strong> da execução e copie a "Mensagem técnica original". Se preciso, gere o diagnóstico em <strong>Configurações › Diagnóstico</strong> e <a href="/comecar/?interesse=equipe">fale com a nossa equipe</a>. Nunca envie senhas nem chaves de acesso.</p>
+    </aside>
+    
+    <nav class="related" aria-labelledby="rel">
+      <h2 id="rel">Artigos relacionados</h2>
+      <ul><li><a href="/ajuda/acesso-negado/">Acesso negado a arquivos, pastas ou ao host de VMs</a></li><li><a href="/ajuda/credencial-destino/">Credencial de acesso ao destino recusada ou expirada</a></li><li><a href="/ajuda/dados-danificados/">Dado do repositório não confere (possível corrompimento)</a></li></ul>
+    </nav>
+    
+    <p><a href="/ajuda/">← Todos os artigos</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <picture class="foot-mark"><source srcset="/assets/brand/prontobackup-simbolo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="32" height="32"></picture>
+      <p><strong>ProntoBackup</strong><br>Backup simples. Pronto para restaurar.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="/ajuda/">Central de ajuda</a></li>
+      <li><a href="/teste-gratis/">Teste grátis</a></li>
+      <li><a href="https://prontobackup.github.io/atualizacoes/">Versões publicadas</a></li>
+      <li><a href="/comecar/?interesse=equipe">Fale com nossa equipe</a></li>
+      <li><a href="/privacidade/">Privacidade</a></li>
+    </ul>
+    <p class="foot-copy">© 2026 ProntoBackup. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
+
