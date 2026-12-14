@@ -1,18 +1,25 @@
-// Formulário de captação (landing page). Sem JavaScript, o navegador envia o
-// formulário direto ao endereço configurado. Com JavaScript: valida, guarda a
-// origem da visita (utm_*), envia e leva para a página de agradecimento.
+// Formulário da landing page. Sem JavaScript, o navegador envia direto ao
+// endereço configurado. Com JavaScript: ajusta o título ao pedido (?interesse=),
+// valida, guarda a origem da visita (utm_*), envia e leva ao agradecimento.
 (function () {
   "use strict";
   var form = document.getElementById("lead");
   if (!form) return;
   var msg = document.getElementById("lead-msg");
   var params = new URLSearchParams(location.search);
+  var TEXT = {
+    teste: ["Versão de avaliação · 14 dias", "Cadastre-se para testar grátis", "Obter meu teste grátis"],
+    especialista: ["Fale com um especialista", "Conte sobre o seu ambiente", "Quero falar com um especialista"],
+    equipe: ["Já é cliente", "Fale com nossa equipe", "Enviar para a equipe"]
+  };
+  var want = (params.get("interesse") || "teste").replace(/[^a-z]/g, "");
+  if (!TEXT[want]) want = "teste";
+  form.elements.interesse.value = want;
+  document.getElementById("lp-eyebrow").textContent = TEXT[want][0];
+  document.getElementById("form-title").textContent = TEXT[want][1];
+  var btn = document.getElementById("lead-btn");
+  btn.textContent = TEXT[want][2];
 
-  var want = params.get("interesse");
-  if (want) {
-    var r = form.querySelector('input[name="interesse"][value="' + want.replace(/[^a-z]/g, "") + '"]');
-    if (r) r.checked = true;
-  }
   var origin = [];
   ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (k) {
     var v = params.get(k);
@@ -27,24 +34,26 @@
     msg.hidden = false;
   }
   function value(n) { return (form.elements[n] && form.elements[n].value || "").trim(); }
+  var REQUIRED = [["nome", "o seu nome"], ["sobrenome", "o seu sobrenome"], ["email", "o seu e-mail"], ["telefone", "um telefone"], ["empresa", "a empresa"], ["estado", "o estado"]];
 
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
     if (value("website")) return; // robô preencheu o campo escondido
-    if (!value("nome")) { show("Informe o seu nome.", false); form.elements.nome.focus(); return; }
+    for (var i = 0; i < REQUIRED.length; i++) {
+      if (!value(REQUIRED[i][0])) { show("Informe " + REQUIRED[i][1] + ".", false); form.elements[REQUIRED[i][0]].focus(); return; }
+    }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value("email"))) { show("Informe um e-mail válido.", false); form.elements.email.focus(); return; }
-    if (!form.elements.consentimento.checked) { show("Marque a concordância para podermos responder.", false); return; }
-    var interesse = (form.querySelector('input[name="interesse"]:checked') || {}).value || "";
 
     if (form.dataset.mode === "mailto") {
-      var lines = ["Nome: " + value("nome"), "E-mail: " + value("email"), "Empresa: " + value("empresa"),
-        "Telefone: " + value("telefone"), "Pedido: " + interesse, "O que proteger: " + value("ambiente"), "Origem: " + value("origem")];
-      location.href = "mailto:" + form.dataset.email + "?subject=" + encodeURIComponent("ProntoBackup: " + interesse) +
+      var lines = ["Pedido: " + TEXT[want][1], "Nome: " + value("nome") + " " + value("sobrenome"), "E-mail: " + value("email"),
+        "Telefone: " + value("telefone"), "Empresa: " + value("empresa"), "Estado: " + value("estado"),
+        "Quer novidades: " + (form.elements.marketing.checked ? "sim" : "não"), "Origem: " + value("origem")];
+      location.href = "mailto:" + form.dataset.email + "?subject=" + encodeURIComponent("ProntoBackup: " + TEXT[want][1]) +
         "&body=" + encodeURIComponent(lines.join("\n"));
       show("Abrimos o seu programa de e-mail com a mensagem pronta. Se ele não abriu, escreva para " + form.dataset.email + ".", true);
       return;
     }
-    var btn = form.querySelector("button[type=submit]");
+    var label = btn.textContent;
     btn.disabled = true;
     btn.textContent = "Enviando…";
     fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
@@ -54,7 +63,7 @@
       })
       .catch(function () {
         btn.disabled = false;
-        btn.textContent = "Enviar";
+        btn.textContent = label;
         show("Não conseguimos enviar agora. Tente de novo em instantes.", false);
       });
   });

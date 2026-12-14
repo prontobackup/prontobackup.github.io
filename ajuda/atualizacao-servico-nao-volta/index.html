@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; media-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>O serviço não volta depois da atualização | Ajuda ProntoBackup</title>
+<meta name="description" content="Depois de clicar em Atualizar, a tela fica em &#34;Reiniciando o serviço…&#34; e, depois de alguns minutos, avisa que o serviço do ProntoBackup não voltou. O pain…">
+
+<link rel="canonical" href="https://prontobackup.github.io/ajuda/atualizacao-servico-nao-volta/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProntoBackup">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="O serviço não volta depois da atualização | Ajuda ProntoBackup">
+<meta property="og:description" content="Depois de clicar em Atualizar, a tela fica em &#34;Reiniciando o serviço…&#34; e, depois de alguns minutos, avisa que o serviço do ProntoBackup não voltou. O pain…">
+<meta property="og:url" content="https://prontobackup.github.io/ajuda/atualizacao-servico-nao-volta/">
+<meta name="theme-color" content="#10243A">
+<link rel="icon" href="/assets/brand/prontobackup-favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","about":"ProntoBackup","dateModified":"2026-12-08","description":"Depois de clicar em Atualizar, a tela fica em \"Reiniciando o serviço…\" e, depois de alguns minutos, avisa que o serviço do ProntoBackup não voltou. O pain…","headline":"O serviço não volta depois da atualização","inLanguage":"pt-BR","publisher":{"@type":"Organization","name":"ProntoBackup"},"url":"https://prontobackup.github.io/ajuda/atualizacao-servico-nao-volta/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://prontobackup.github.io/","name":"Início","position":1},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/","name":"Ajuda","position":2},{"@type":"ListItem","item":"https://prontobackup.github.io/ajuda/atualizacao-servico-nao-volta/","name":"O serviço não volta depois da atualização","position":3}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="ProntoBackup, página inicial">
+      <picture>
+        <source srcset="/assets/brand/prontobackup-logo-escuro.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
+      </picture>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
+        <li class="nav-text"><a href="/#como-funciona">Como trabalhamos</a></li>
+        <li class="nav-text"><a href="/#suporte">Suporte</a></li>
+        <li class="nav-text"><a href="/ajuda/" aria-current="page">Ajuda</a></li>
+        <li class="nav-text"><a href="/comecar/?interesse=especialista">Contato</a></li>
+        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> <span aria-hidden="true">›</span> <a href="/ajuda/">Ajuda</a> <span aria-hidden="true">›</span> <span>Atualização</span></nav>
+    <h1>O serviço não volta depois da atualização</h1>
+    <p class="muted small">Revisado em <time datetime="2026-12-08">08/12/2026</time></p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap narrow">
+    <article class="doc">
+<h2>O que aparece</h2>
+<p>Depois de clicar em <strong>Atualizar</strong>, a tela fica em &#34;Reiniciando o serviço…&#34; e, depois de alguns minutos, avisa que o serviço do ProntoBackup não voltou. O painel não abre mais.</p>
+<h2>Por que acontece</h2>
+<p>Na troca de versão, o serviço para e o <strong>ProntoBackup Atualizador</strong> instala os arquivos novos. Se a versão nova não responde em 2 minutos, o Atualizador volta sozinho para a anterior. Quando nem isso acontece, quase sempre um <strong>antivírus</strong> bloqueou o programa: o Microsoft Defender, por exemplo, pode pôr o executável em quarentena por análise de comportamento, mesmo sem nenhum problema real. Os dados, o cadastro e os backups não são afetados.</p>
+<h2>O que fazer</h2>
+<ol>
+<li>No servidor, abra o <strong>PowerShell como Administrador</strong> e confira os serviços:
+<pre><code>Get-Service backupFlex, backupFlexUpdater</code></pre>
+</li>
+<li>Veja se o Defender bloqueou algum arquivo do ProntoBackup:
+<pre><code>Get-MpThreatDetection | Sort-Object InitialDetectionTime -Descending | Select-Object -First 5 | Format-List InitialDetectionTime, Resources, ActionSuccess</code></pre>
+</li>
+<li>Se aparecer algum arquivo da pasta do ProntoBackup, <strong>não apague nada</strong> e chame o suporte. A volta é feita restaurando da quarentena e criando as exceções do ProntoBackup no antivírus.</li>
+<li>Se não houver bloqueio e o serviço estiver parado, tente iniciá-lo: e veja as últimas linhas do registro do Atualizador, na pasta de dados (<code>C:\ProgramData\backupFlex\logs\updater.log</code>).
+<pre><code>Start-Service backupFlex</code></pre>
+</li>
+</ol>
+<h2>Quando chamar o suporte</h2>
+<ul>
+<li>O antivírus bloqueou um arquivo do ProntoBackup.</li>
+<li>O serviço não inicia, ou o painel continua sem abrir depois de iniciá-lo.</li>
+</ul>
+
+    </article>
+    <aside class="help-box">
+      <h2>Não resolveu?</h2>
+      <p>Abra <strong>Histórico › Ver detalhes</strong> da execução e copie a "Mensagem técnica original". Se preciso, gere o diagnóstico em <strong>Configurações › Diagnóstico</strong> e <a href="/comecar/?interesse=equipe">fale com a nossa equipe</a>. Nunca envie senhas nem chaves de acesso.</p>
+    </aside>
+    
+    <nav class="related" aria-labelledby="rel">
+      <h2 id="rel">Artigos relacionados</h2>
+      <ul><li><a href="/ajuda/atualizador-parado/">Serviço ProntoBackup Atualizador não está rodando</a></li><li><a href="/ajuda/atualizacao-consulta-falhou/">Não foi possível consultar se há versão nova</a></li><li><a href="/ajuda/servico-fora-do-ar/">O serviço ficou fora do ar durante a execução</a></li></ul>
+    </nav>
+    
+    <p><a href="/ajuda/">← Todos os artigos</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="foot-brand" href="/"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="28" height="28"><strong>ProntoBackup</strong></a>
+      <span class="foot-slogan">Backup simples. Pronto para restaurar.</span>
+      <a href="/comecar/?interesse=equipe">Fale com nossa equipe →</a>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ProntoBackup</span>
+      <a href="mailto:%3ce-mail%20de%20suporte%3e">&lt;e-mail de suporte&gt;</a>
+      <a href="/ajuda/">Central de ajuda</a>
+      <a href="/privacidade/">Privacidade</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/anim.js" defer></script>
+</body>
+</html>
+
+
+
