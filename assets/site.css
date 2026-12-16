@@ -430,3 +430,27 @@ h2.center { margin-bottom: 0.3em; }
 @media (max-width: 980px) { .hero-in:has(.vid) { grid-template-columns: 1fr; } }
 .hero-in:has(.vid) .tiles { grid-template-columns: repeat(2, 1fr); max-width: 420px; }
 .hero-in:has(.vid) .tile strong { white-space: nowrap; }
+
+/* Caixa "Enviar mensagem" (contato.js, D-106) */
+.dlg { width: min(520px, calc(100vw - 32px)); padding: 24px 26px; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 24px 60px rgba(16,36,58,.25); }
+.dlg::backdrop { background: rgba(8,20,31,.55); }
+.dlg-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.dlg-head h2 { font-size: 1.35rem; margin: 0; }
+.dlg-x { font: inherit; font-size: 1.6rem; line-height: 1; padding: 2px 10px; color: var(--muted); background: transparent; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }
+.dlg-x:hover { color: var(--text); }
+.dlg-sub { color: var(--muted); margin: 6px 0 12px; }
+.dlg-form { display: grid; gap: 6px; }
+.dlg-form label { font-weight: 600; font-size: 0.92rem; margin-top: 6px; }
+.dlg-form input[type=text], .dlg-form input[type=email], .dlg-form textarea { width: 100%; font: inherit; font-size: 1rem; padding: 10px 12px; color: var(--text); background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; resize: vertical; }
+.dlg-form input:focus, .dlg-form textarea:focus { border-color: var(--accent); outline: none; }
+.dlg-form[hidden] { display: none; }
+
+/* Landing page de pré-lançamento (D-111) */
+.lp-form select { width: 100%; font: inherit; font-size: 1rem; padding: 11px 13px; color: var(--text); background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; }
+.lp-form select:focus { border-color: var(--accent); outline: none; }
+.lp-form h3 { font-size: 1.3rem; margin: 0 0 4px; }
+.pl-steps { padding-left: 1.3em; margin: 18px 0; display: grid; gap: 12px; }
+.pl-steps li { padding-left: 4px; }
+.pl-ok { padding: 8px 4px; }
+.pl-ok h3 { color: var(--accent); font-size: 1.4rem; margin: 0 0 8px; }
+.pl-ok:focus { outline: none; }

@@ -3,25 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; media-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; media-src &#39;self&#39;; connect-src &#39;self&#39; https://script.google.com https://script.googleusercontent.com; form-action &#39;self&#39; https://script.google.com https://script.googleusercontent.com; base-uri &#39;self&#39;">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>ProntoBackup: backup simples, pronto para restaurar</title>
-<meta name="description" content="Backup de VMware ESXi, NAS, compartilhamentos e arquivos, com criptografia, cópias automáticas fora da empresa e painel em português.">
+<title>Vem aí o ProntoBackup: entre na lista de espera</title>
+<meta name="description" content="Backup corporativo robusto e simples de usar: VMware, servidores de arquivos e NAS, criado e em uso na 2flex Telecom. Entre na lista: os 30 primeiros testam por 30 dias.">
 
 <link rel="canonical" href="https://prontobackup.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ProntoBackup">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="ProntoBackup: backup simples, pronto para restaurar">
-<meta property="og:description" content="Backup de VMware ESXi, NAS, compartilhamentos e arquivos, com criptografia, cópias automáticas fora da empresa e painel em português.">
+<meta property="og:title" content="Vem aí o ProntoBackup: entre na lista de espera">
+<meta property="og:description" content="Backup corporativo robusto e simples de usar: VMware, servidores de arquivos e NAS, criado e em uso na 2flex Telecom. Entre na lista: os 30 primeiros testam por 30 dias.">
 <meta property="og:url" content="https://prontobackup.github.io/">
 <meta name="theme-color" content="#10243A">
 <link rel="icon" href="/assets/brand/prontobackup-favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","email":"\u003ce-mail de suporte\u003e","logo":"https://prontobackup.github.io/assets/brand/prontobackup-simbolo.svg","name":"ProntoBackup","slogan":"Backup simples. Pronto para restaurar.","url":"https://prontobackup.github.io/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","applicationCategory":"UtilitiesApplication","description":"Backup de VMware ESXi, NAS, compartilhamentos e arquivos, com criptografia, cópias automáticas e painel em português.","inLanguage":"pt-BR","name":"ProntoBackup","offers":{"@type":"Offer","description":"Avaliação completa por 14 dias","price":"0","priceCurrency":"BRL"},"operatingSystem":"Windows, Linux","url":"https://prontobackup.github.io/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Backup é ter cópias dos dados em pontos no tempo. Recuperação de desastres é o plano para colocar a operação de volta no ar depois de um incidente grave: o que volta primeiro, em quanto tempo, onde e quem faz o quê. O backup é a matéria-prima. O ProntoBackup cuida dos dois: dos backups e do roteiro de recuperação testado."},"name":"Qual a diferença entre backup e recuperação de desastres (DR)?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"RPO é quanto de dados a empresa aceita perder, medido em tempo: com backup diário, até 24 horas. RTO é quanto tempo a operação aguenta ficar parada até voltar. No ProntoBackup, cada job tem o seu RPO, e o painel avisa quando ele não é cumprido."},"name":"O que são RTO e RPO?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Sim. O ProntoBackup é instalado num servidor da sua empresa e protege pastas, compartilhamentos de rede e máquinas virtuais VMware ESXi. Os backups podem ficar só na sua rede, só na nuvem ou nos dois; o recomendado é os dois."},"name":"Funciona dentro da empresa, sem depender da nuvem?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Onde você escolher: pasta local, NAS ou compartilhamento de rede, servidor SFTP ou REST e nuvem compatível com Amazon S3. Depois de cada backup, o ProntoBackup faz sozinho as cópias para os outros destinos."},"name":"Onde os backups podem ficar guardados?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Todo backup é criptografado antes de sair do servidor, as cópias vão automaticamente para outro local e o histórico de pontos de restauração permite voltar a um estado anterior ao ataque. O acesso ao painel tem duplo fator e registro de auditoria. Em breve: cópia imutável, que não pode ser apagada nem por quem tomar o servidor de backup, e alerta de suspeita de ransomware nos arquivos protegidos. O ProntoBackup não substitui o antivírus: ele garante que haja de onde voltar."},"name":"Como o ProntoBackup ajuda contra ransomware?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"O primeiro backup copia tudo; os seguintes leem só o que mudou e guardam apenas os blocos novos. Cada ponto de restauração é completo por si só: não depende de uma cadeia de incrementais, e apagar um ponto antigo não estraga os mais novos."},"name":"Que tipos de backup ele faz?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Com verificação de integridade agendada, que confere os dados guardados, e com restaurações de teste. Máquinas virtuais podem ser restauradas como VM nova e isolada, sem conflito com a produção. Em breve: teste automático de restauração com o tempo medido."},"name":"Como sei que o backup vai funcionar na hora de restaurar?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Não. A configuração é feita por um painel web em português, e a central de ajuda explica cada aviso. A nossa equipe faz o diagnóstico e a implantação junto com você e acompanha depois."},"name":"Preciso de um especialista em backup para usar?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Sim. Sem licença, o ProntoBackup libera todos os recursos por 14 dias. Depois, continua fazendo backup do primeiro job no primeiro repositório; os outros ficam pausados, nada é apagado e as restaurações continuam liberadas."},"name":"Posso testar antes de contratar?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"A primeira resposta vem em até 1 hora útil, de segunda a sexta, das 8h às 18h, e quem atende é técnico. Para emergências fora do horário, como backup parado ou restauração urgente, há plantão para os contatos cadastrados de cada cliente."},"name":"Como funciona o suporte?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Sim. O diagnóstico da sua infraestrutura e a instalação são feitos com a nossa equipe, de forma remota e sem custo, e o suporte nos 14 dias de teste é o mesmo dos clientes."},"name":"O teste grátis tem suporte e ajuda na instalação?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Ajuda nos requisitos de segurança: criptografia dos backups, controle de acesso com perfis e duplo fator, auditoria, retenção configurável e cópias em locais escolhidos pela empresa, inclusive só no Brasil. A conformidade depende também dos processos de cada empresa. O ProntoBackup não tem certificação setorial específica."},"name":"O ProntoBackup ajuda a cumprir a LGPD?"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","email":"contatoprontobackup@gmail.com","logo":"https://prontobackup.github.io/assets/brand/prontobackup-simbolo.svg","name":"ProntoBackup","slogan":"Backup simples. Pronto para restaurar.","url":"https://prontobackup.github.io/"}</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -33,16 +31,7 @@
         <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
       </picture>
     </a>
-    <nav aria-label="Principal">
-      <ul class="nav">
-        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
-        <li class="nav-text"><a href="/#como-funciona">Como trabalhamos</a></li>
-        <li class="nav-text"><a href="/#suporte">Suporte</a></li>
-        <li class="nav-text"><a href="/ajuda/">Ajuda</a></li>
-        <li class="nav-text"><a href="/comecar/?interesse=especialista">Contato</a></li>
-        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis</a></li>
-      </ul>
-    </nav>
+    
   </div>
 </header>
 <main id="conteudo">
@@ -50,20 +39,13 @@
 <section class="hero-dark">
   <div class="wrap hero-in">
     <div class="hero-text intro">
-      <h1>Backup corporativo simples, <span class="hl">pronto para restaurar.</span></h1>
-      <p class="lead">Backups automáticos e criptografados de VMware, servidores de arquivos e NAS, com cópias fora da empresa e uma tela que mostra tudo o que importa. E uma equipe que planeja com você, implanta junto e responde rápido.</p>
+      <p class="eyebrow">Em breve · lista de espera aberta</p>
+      <h1>Vem aí o ProntoBackup: backup corporativo robusto, <span class="hl">simples de usar.</span></h1>
+      <p class="lead">Backups automáticos e criptografados de VMware, servidores de arquivos e NAS, com cópias fora da empresa, verificação de integridade e restauração testada, tudo numa tela que mostra o que importa. Pronto para restaurar quando você precisar. Entre na lista e seja avisado quando o teste for liberado.</p>
       <div class="cta">
-        <a class="btn btn-accent" href="/comecar/?interesse=teste">Iniciar teste grátis</a>
-        <a class="btn btn-light" href="/comecar/?interesse=especialista">Falar com especialista</a>
+        <a class="btn btn-accent" href="#lista">Quero entrar na lista</a>
       </div>
-      <ul class="chips"><li>14 dias grátis, sem cartão</li><li>Implantação com a nossa equipe</li><li>Resposta em até 1 hora útil</li></ul>
-      <div class="tiles">
-        <div class="tile"><strong>1 hora</strong><span>Primeira resposta</span></div>
-        <div class="tile"><strong>Sem custo</strong><span>Implantação no teste</span></div>
-        <div class="tile"><strong>AES-256</strong><span>Criptografia</span></div>
-        <div class="tile"><strong>14 dias</strong><span>Teste grátis</span></div>
-        
-      </div>
+      <ul class="chips"><li>Em uso na 2flex Telecom desde novembro de 2026</li><li>Os 30 primeiros da lista testam por 30 dias</li><li>Painel e suporte em português</li></ul>
     </div>
     <div class="intro intro-2">
 <figure class="win vid">
@@ -84,16 +66,10 @@
   </div>
 </section>
 
-<section id="valor" class="band" aria-labelledby="val">
-  <div class="wrap">
-    <h2 id="val" class="center reveal">Menos tempo monitorando. Mais certeza de que dá para restaurar.</h2>
-    <div class="grid g4">
-      <article class="card value reveal"><h3>Saiba em segundos se está tudo protegido</h3><p>O painel mostra o que rodou, o que falhou, o próximo agendamento e se cada sistema está dentro do RPO. Sem abrir log, sem conferir pasta por pasta.</p></article>
-      <article class="card value reveal"><h3>Menos tempo vigiando, mais tempo resolvendo</h3><p>O ProntoBackup trabalha sozinho e só chama a sua atenção quando algo precisa de você: falha, aviso, destino sem conexão ou espaço acabando.</p></article>
-      <article class="card value reveal"><h3>Problemas antes de virar incidente</h3><p>Previsão de quando cada destino vai encher, verificação de integridade agendada e aviso de RPO estourado. Você age antes de perder um backup.</p></article>
-      <article class="card value reveal"><h3>Prova para a diretoria e a auditoria</h3><p>Relatório em PDF de cada backup, histórico completo e registro de quem fez o quê no sistema.</p></article>
-      
-    </div>
+<section id="em-producao" class="band" aria-labelledby="prod">
+  <div class="wrap narrow center">
+    <h2 id="prod" class="reveal">Nasceu protegendo uma operação de verdade</h2>
+    <p class="lead reveal">O ProntoBackup foi criado dentro da 2flex Telecom e protege a produção dela todas as noites: o servidor de arquivos e as máquinas virtuais VMware, com cópias no NAS, na nuvem da 2flex e na AWS. Antes de chegar até você, ele passa por testes de queda de rede, disco cheio, desligamento forçado, repositório danificado e segurança.</p>
   </div>
 </section>
 
@@ -113,7 +89,7 @@
 
 <section id="recursos" class="band" aria-labelledby="rec">
   <div class="wrap">
-    <h2 id="rec" class="center reveal">O que ele faz hoje</h2>
+    <h2 id="rec" class="center reveal">O que ele já faz</h2>
     <div class="grid g3">
       <article class="card feat reveal"><h3>Backup incremental para sempre</h3><p>Depois do primeiro, cada backup lê só o que mudou e grava só blocos novos, com deduplicação e compressão.</p></article>
       <article class="card feat reveal"><h3>Criptografia em todos os destinos</h3><p>Os dados saem do servidor já criptografados (AES-256). Sem a chave do repositório, ninguém lê o backup.</p></article>
@@ -133,89 +109,78 @@
   </div>
 </section>
 
-<section id="plataformas" class="band band-alt" aria-labelledby="plat">
-  <div class="wrap">
-    <h2 id="plat" class="center reveal">O que o ProntoBackup protege</h2>
-    <p class="lead center narrow">Disponível hoje e o que está chegando. Prometemos só o que já funciona.</p>
-    <ul class="plats">
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>Windows Server</strong><small>Servidor de arquivos</small></span><span class="plat-st st-on">Disponível</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>Compartilhamentos de rede (SMB)</strong><small>Arquivos</small></span><span class="plat-st st-on">Disponível</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>NAS</strong><small>Arquivos e destino</small></span><span class="plat-st st-on">Disponível</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>VMware ESXi</strong><small>Máquinas virtuais</small></span><span class="plat-st st-on">Disponível</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>Amazon S3</strong><small>Nuvem (destino)</small></span><span class="plat-st st-on">Disponível</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>Pasta local ou disco externo</strong><small>Destino</small></span><span class="plat-st st-on">Disponível</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>Microsoft Hyper-V</strong><small>Máquinas virtuais</small></span><span class="plat-st st-soon">Em breve</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>Proxmox VE</strong><small>Máquinas virtuais</small></span><span class="plat-st st-soon">Em breve</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>XCP-ng e Citrix Hypervisor</strong><small>Máquinas virtuais</small></span><span class="plat-st st-soon">Em breve</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>Servidores Linux</strong><small>Servidor</small></span><span class="plat-st st-soon">Em breve</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>SQL Server, PostgreSQL e MySQL</strong><small>Banco de dados</small></span><span class="plat-st st-soon">Em breve</span></li>
-      <li class="plat reveal"><span class="plat-ico" aria-hidden="true"></span><span class="plat-txt"><strong>Oracle Database</strong><small>Banco de dados</small></span><span class="plat-st st-soon">Em breve</span></li>
+<section id="lista" class="lp band-alt" aria-labelledby="lista-titulo">
+  <div class="wrap lp-in">
+    <div class="lp-text">
+      <p class="eyebrow">Lista de espera</p>
+      <h2 id="lista-titulo">Seja avisado no lançamento</h2>
+      <ol class="pl-steps">
+        <li><strong>Cadastre-se agora.</strong> Leva menos de um minuto e não tem custo.</li>
+        <li><strong>Receba o aviso.</strong> Quando o teste for liberado, enviamos por e-mail e WhatsApp o link para baixar e instalar.</li>
+        <li><strong>Teste no seu ambiente.</strong> Os <strong>30 primeiros da lista</strong> testam todos os recursos por <strong>30 dias</strong>; os demais, por 14 dias.</li>
+      </ol>
+      <p class="muted small">Não divulgamos data de lançamento: o ProntoBackup só é liberado depois de passar por todos os testes de segurança. Os planos e preços serão divulgados no lançamento.</p>
+    </div>
+    <div class="lp-form card">
       
-    </ul>
-  </div>
-</section>
-
-<section id="como-funciona" class="band" aria-labelledby="como">
-  <div class="wrap">
-    <h2 id="como" class="center reveal">Planejado antes, sem surpresas na implantação</h2>
-    <p class="lead center narrow">Antes de instalar, a gente estuda a sua infraestrutura com você e combina o que vai ser feito e como. Só depois vem a implantação real.</p>
-    <ol class="steps steps4">
-      <li class="reveal"><h3>Diagnóstico da sua infraestrutura</h3><p>Antes de instalar qualquer coisa, estudamos com você o que precisa ser protegido, onde está, quanto cresce e quanto tempo cada sistema pode ficar parado. Sem custo.</p></li>
-      <li class="reveal"><h3>Plano de implantação</h3><p>Desenhamos juntos o que vai ser copiado, para onde, com que frequência e por quanto tempo, com uma cópia fora da empresa (regra 3-2-1). Você aprova antes.</p></li>
-      <li class="reveal"><h3>Teste grátis acompanhado</h3><p>14 dias com todos os recursos, instalado com a nossa equipe, de forma remota e sem custo. Você vê os backups rodando no seu ambiente real.</p></li>
-      <li class="reveal"><h3>Implantação e acompanhamento</h3><p>Restauração testada antes de dar por entregue, documentação do ambiente e suporte contínuo depois.</p></li>
-      
-    </ol>
-  </div>
-</section>
-
-<section id="suporte" class="band band-alt" aria-labelledby="sup">
-  <div class="wrap">
-    <h2 id="sup" class="center reveal">Suporte de verdade, desde o primeiro dia</h2>
-    <p class="lead center narrow">Backup é a última linha de defesa. Quando você precisa, precisa rápido, e quem responde é técnico.</p>
-    <div class="grid g4">
-      <article class="card value reveal"><h3>Primeira resposta em até 1 hora útil</h3><p>De segunda a sexta, das 8h às 18h. Quem atende é técnico, não robô.</p></article>
-      <article class="card value reveal"><h3>Plantão para emergências</h3><p>Backup parado ou restauração urgente fora do horário: plantão para os contatos cadastrados de cada cliente.</p></article>
-      <article class="card value reveal"><h3>Suporte desde o teste grátis</h3><p>Você não testa sozinho: o mesmo suporte do cliente vale nos 14 dias de teste.</p></article>
-      <article class="card value reveal"><h3>Implantação com a nossa equipe</h3><p>Diagnóstico, instalação e configuração feitos junto com você, de forma remota e sem custo.</p></article>
+      <div id="lista-ok" class="pl-ok" hidden tabindex="-1">
+        <h3>Você está na lista!</h3>
+        <p id="lista-pos"></p>
+        <p>Quando o teste for liberado, você recebe o aviso por e-mail e WhatsApp. Fique de olho também na caixa de spam.</p>
+      </div>
+      <form id="lista-form" method="post" action="https://script.google.com/macros/s/AKfycbxRcuNH_aHRt-9ixsi9N7pKvCUqp_cal-Ph3ozx7o0ShgplW85cjYuTaC2cDlOj6IpC/exec" novalidate aria-labelledby="lista-form-titulo">
+        <h3 id="lista-form-titulo">Entrar na lista de espera</h3>
+        <input type="hidden" name="interesse" value="lista">
+        <input type="hidden" name="origem" value="">
+        <input type="hidden" name="pagina" value="">
+        <label for="l-nome">Nome*</label>
+        <input id="l-nome" name="nome" type="text" autocomplete="name" required maxlength="80">
+        <label for="l-email">E-mail*</label>
+        <input id="l-email" name="email" type="email" autocomplete="email" required maxlength="160">
+        <label for="l-wa">WhatsApp com DDD*</label>
+        <input id="l-wa" name="whatsapp" type="tel" autocomplete="tel" placeholder="(11) 99999-0000" required maxlength="30">
+        <label for="l-empresa">Empresa</label>
+        <input id="l-empresa" name="empresa" type="text" autocomplete="organization" maxlength="120">
+        <label for="l-amb">Quantos servidores e VMs vocês têm?</label>
+        <select id="l-amb" name="ambiente">
+          <option value="">Prefiro não informar</option>
+          <option>1 servidor</option>
+          <option>2 a 5</option>
+          <option>6 a 20</option>
+          <option>Mais de 20</option>
+        </select>
+        <label for="l-bkp">O que usam hoje para backup?</label>
+        <select id="l-bkp" name="backup_atual">
+          <option value="">Prefiro não informar</option>
+          <option>Veeam</option>
+          <option>Windows Server Backup</option>
+          <option>Cópia manual ou script</option>
+          <option>Outro programa</option>
+          <option>Nenhum</option>
+        </select>
+        <label for="l-cidade">Cidade/UF</label>
+        <input id="l-cidade" name="cidade" type="text" autocomplete="address-level2" placeholder="Ex.: Campinas/SP" maxlength="60">
+        <div class="hp" aria-hidden="true"><label for="l-site">Não preencha</label><input id="l-site" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="check"><input type="checkbox" name="aviso" value="sim" required><span>Quero receber por e-mail e WhatsApp o aviso de lançamento e o link para testar o ProntoBackup.*</span></label>
+        <p class="legal">Usamos estes dados só para avisar sobre o lançamento e o teste, conforme a <a href="/privacidade/">Política de Privacidade</a>. Para sair da lista, é só pedir.</p>
+        <p id="lista-msg" class="form-msg" role="alert" hidden></p>
+        <button type="submit" class="btn btn-primary-strong btn-full" id="lista-btn">Entrar na lista</button>
+      </form>
       
     </div>
-    <p class="soon-line">Canais: <a href="mailto:%3ce-mail%20de%20suporte%3e">&lt;e-mail de suporte&gt;</a> · <a href="/ajuda/">Central de ajuda</a>, aberta 24 horas.</p>
   </div>
 </section>
 
 <section id="perguntas" class="band" aria-labelledby="faq">
   <div class="wrap narrow">
     <h2 id="faq" class="center">Perguntas frequentes</h2>
-    <details class="faq"><summary>Qual a diferença entre backup e recuperação de desastres (DR)?</summary><p>Backup é ter cópias dos dados em pontos no tempo. Recuperação de desastres é o plano para colocar a operação de volta no ar depois de um incidente grave: o que volta primeiro, em quanto tempo, onde e quem faz o quê.</p><p>O backup é a matéria-prima. O ProntoBackup cuida dos dois: dos backups e do roteiro de recuperação testado.</p></details>
-    <details class="faq"><summary>O que são RTO e RPO?</summary><p>RPO é quanto de dados a empresa aceita perder, medido em tempo: com backup diário, até 24 horas. RTO é quanto tempo a operação aguenta ficar parada até voltar.</p><p>No ProntoBackup, cada job tem o seu RPO, e o painel avisa quando ele não é cumprido.</p></details>
-    <details class="faq"><summary>Funciona dentro da empresa, sem depender da nuvem?</summary><p>Sim. O ProntoBackup é instalado num servidor da sua empresa e protege pastas, compartilhamentos de rede e máquinas virtuais VMware ESXi. Os backups podem ficar só na sua rede, só na nuvem ou nos dois; o recomendado é os dois.</p></details>
-    <details class="faq"><summary>Onde os backups podem ficar guardados?</summary><p>Onde você escolher: pasta local, NAS ou compartilhamento de rede, servidor SFTP ou REST e nuvem compatível com Amazon S3. Depois de cada backup, o ProntoBackup faz sozinho as cópias para os outros destinos.</p></details>
-    <details class="faq"><summary>Como o ProntoBackup ajuda contra ransomware?</summary><p>Todo backup é criptografado antes de sair do servidor, as cópias vão automaticamente para outro local e o histórico de pontos de restauração permite voltar a um estado anterior ao ataque. O acesso ao painel tem duplo fator e registro de auditoria.</p><p>Em breve: cópia imutável, que não pode ser apagada nem por quem tomar o servidor de backup, e alerta de suspeita de ransomware nos arquivos protegidos. O ProntoBackup não substitui o antivírus: ele garante que haja de onde voltar.</p></details>
-    <details class="faq"><summary>Que tipos de backup ele faz?</summary><p>O primeiro backup copia tudo; os seguintes leem só o que mudou e guardam apenas os blocos novos. Cada ponto de restauração é completo por si só: não depende de uma cadeia de incrementais, e apagar um ponto antigo não estraga os mais novos.</p></details>
-    <details class="faq"><summary>Como sei que o backup vai funcionar na hora de restaurar?</summary><p>Com verificação de integridade agendada, que confere os dados guardados, e com restaurações de teste. Máquinas virtuais podem ser restauradas como VM nova e isolada, sem conflito com a produção.</p><p>Em breve: teste automático de restauração com o tempo medido.</p></details>
-    <details class="faq"><summary>Preciso de um especialista em backup para usar?</summary><p>Não. A configuração é feita por um painel web em português, e a central de ajuda explica cada aviso. A nossa equipe faz o diagnóstico e a implantação junto com você e acompanha depois.</p></details>
-    <details class="faq"><summary>Posso testar antes de contratar?</summary><p>Sim. Sem licença, o ProntoBackup libera todos os recursos por 14 dias. Depois, continua fazendo backup do primeiro job no primeiro repositório; os outros ficam pausados, nada é apagado e as restaurações continuam liberadas.</p></details>
-    <details class="faq"><summary>Como funciona o suporte?</summary><p>A primeira resposta vem em até 1 hora útil, de segunda a sexta, das 8h às 18h, e quem atende é técnico. Para emergências fora do horário, como backup parado ou restauração urgente, há plantão para os contatos cadastrados de cada cliente.</p></details>
-    <details class="faq"><summary>O teste grátis tem suporte e ajuda na instalação?</summary><p>Sim. O diagnóstico da sua infraestrutura e a instalação são feitos com a nossa equipe, de forma remota e sem custo, e o suporte nos 14 dias de teste é o mesmo dos clientes.</p></details>
-    <details class="faq"><summary>O ProntoBackup ajuda a cumprir a LGPD?</summary><p>Ajuda nos requisitos de segurança: criptografia dos backups, controle de acesso com perfis e duplo fator, auditoria, retenção configurável e cópias em locais escolhidos pela empresa, inclusive só no Brasil.</p><p>A conformidade depende também dos processos de cada empresa. O ProntoBackup não tem certificação setorial específica.</p></details>
-    
+    <details class="faq"><summary>Quando o ProntoBackup será lançado?</summary><p>Ainda sem data marcada. Ele só é liberado depois de concluir os testes de segurança e de estresse. Quem está na lista recebe o aviso primeiro, por e-mail e WhatsApp.</p></details>
+    <details class="faq"><summary>Quanto vai custar?</summary><p>Os planos e preços serão divulgados no lançamento. O teste é gratuito: 30 dias para os 30 primeiros da lista e 14 dias para os demais.</p></details>
+    <details class="faq"><summary>Ele já é usado em produção?</summary><p>Sim. O ProntoBackup protege a produção da 2flex Telecom desde novembro de 2026: servidor de arquivos e máquinas virtuais VMware, com cópias no NAS, na nuvem e na AWS.</p></details>
+    <details class="faq"><summary>O que vocês fazem com os meus dados?</summary><p>Usamos só para avisar sobre o lançamento e o teste. Não vendemos nem compartilhamos para propaganda. Para sair da lista, peça pelo e-mail de contato e apagamos o seu cadastro.</p></details>
   </div>
 </section>
-
-<section id="contato" class="band band-alt">
-  <div class="wrap">
-    <div class="cta-box reveal">
-      <h2>Não sabe por onde começar?</h2>
-      <p>Fazemos o diagnóstico da sua infraestrutura sem custo e montamos o plano com você. Depois, 14 dias grátis com a implantação feita pela nossa equipe.</p>
-      <div class="cta center">
-        <a class="btn btn-accent" href="/comecar/?interesse=teste">Iniciar teste grátis</a>
-        <a class="btn btn-light" href="/comecar/?interesse=especialista">Falar com especialista</a>
-      </div>
-      <p class="small">Já é cliente? <a href="/comecar/?interesse=equipe">Fale com nossa equipe</a></p>
-    </div>
-  </div>
-</section>
+<script src="/assets/lista.js" defer></script>
 
 </main>
 <footer class="foot">
@@ -223,16 +188,37 @@
     <div class="foot-top">
       <a class="foot-brand" href="/"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="28" height="28"><strong>ProntoBackup</strong></a>
       <span class="foot-slogan">Backup simples. Pronto para restaurar.</span>
-      <a href="/comecar/?interesse=equipe">Fale com nossa equipe →</a>
+      <a href="/#lista">Entrar na lista de espera →</a>
     </div>
     <div class="foot-bottom">
       <span>© 2026 ProntoBackup</span>
-      <a href="mailto:%3ce-mail%20de%20suporte%3e">&lt;e-mail de suporte&gt;</a>
-      <a href="/ajuda/">Central de ajuda</a>
+      <a href="mailto:contatoprontobackup@gmail.com">contatoprontobackup@gmail.com</a>
+      
       <a href="/privacidade/">Privacidade</a>
     </div>
   </div>
 </footer>
+
+<dialog id="caixa-msg" class="dlg" aria-labelledby="contato-titulo">
+  <div class="dlg-head"><h2 id="contato-titulo">Enviar mensagem</h2><button type="button" class="dlg-x" id="contato-fechar" aria-label="Fechar">×</button></div>
+  <p class="dlg-sub">Escreva aqui e clique em Enviar. A mensagem chega direto na nossa equipe.</p>
+  <form id="contato-form" class="dlg-form" method="post" action="https://script.google.com/macros/s/AKfycbxRcuNH_aHRt-9ixsi9N7pKvCUqp_cal-Ph3ozx7o0ShgplW85cjYuTaC2cDlOj6IpC/exec" data-email="contatoprontobackup@gmail.com" novalidate>
+    <input type="hidden" name="interesse" value="mensagem">
+    <input type="hidden" name="pagina" value="">
+    <label for="c-nome">Nome</label>
+    <input id="c-nome" name="nome" type="text" autocomplete="name" required maxlength="80">
+    <label for="c-email">E-mail para resposta</label>
+    <input id="c-email" name="email" type="email" autocomplete="email" required maxlength="160">
+    <label for="c-msg">Mensagem</label>
+    <textarea id="c-msg" name="mensagem" rows="6" required maxlength="4000"></textarea>
+    <div class="hp" aria-hidden="true"><label for="c-site">Não preencha</label><input id="c-site" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <p class="legal">Ao enviar, você concorda que os seus dados sejam usados para responder a esta mensagem, conforme a <a href="/privacidade/">Política de Privacidade</a>.</p>
+    <button type="submit" class="btn btn-primary-strong btn-full" id="contato-btn">Enviar</button>
+  </form>
+  <p id="contato-msg" class="form-msg" role="alert" hidden></p>
+</dialog>
+<script src="/assets/contato.js" defer></script>
+
 <script src="/assets/anim.js" defer></script>
 </body>
 </html>

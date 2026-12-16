@@ -56,9 +56,15 @@
     var label = btn.textContent;
     btn.disabled = true;
     btn.textContent = "Enviando…";
-    fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+    // Corpo urlencoded: o Apps Script (D-106) só lê os campos assim, e é um pedido
+    // "simples" (sem consulta prévia de CORS). A resposta é JSON {ok: true|false}.
+    fetch(form.action, { method: "POST", body: new URLSearchParams(new FormData(form)), headers: { Accept: "application/json" } })
       .then(function (res) {
         if (!res.ok) throw new Error(String(res.status));
+        return res.json().catch(function () { return { ok: true }; });
+      })
+      .then(function (d) {
+        if (d && d.ok === false) throw new Error(d.erro || "falha");
         location.href = form.dataset.next;
       })
       .catch(function () {

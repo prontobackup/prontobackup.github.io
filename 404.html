@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; media-src &#39;self&#39;; connect-src &#39;self&#39;; form-action &#39;self&#39;; base-uri &#39;self&#39;">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; img-src &#39;self&#39; data:; style-src &#39;self&#39;; script-src &#39;self&#39;; font-src &#39;self&#39;; media-src &#39;self&#39;; connect-src &#39;self&#39; https://script.google.com https://script.googleusercontent.com; form-action &#39;self&#39; https://script.google.com https://script.googleusercontent.com; base-uri &#39;self&#39;">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Página não encontrada | ProntoBackup</title>
 <meta name="description" content="A página procurada não existe.">
@@ -31,16 +31,7 @@
         <img src="/assets/brand/prontobackup-logo-claro.svg" alt="ProntoBackup" width="206" height="40">
       </picture>
     </a>
-    <nav aria-label="Principal">
-      <ul class="nav">
-        <li class="nav-text"><a href="/#recursos">Recursos</a></li>
-        <li class="nav-text"><a href="/#como-funciona">Como trabalhamos</a></li>
-        <li class="nav-text"><a href="/#suporte">Suporte</a></li>
-        <li class="nav-text"><a href="/ajuda/">Ajuda</a></li>
-        <li class="nav-text"><a href="/comecar/?interesse=especialista">Contato</a></li>
-        <li><a class="btn btn-sm" href="/comecar/?interesse=teste">Teste grátis</a></li>
-      </ul>
-    </nav>
+    
   </div>
 </header>
 <main id="conteudo">
@@ -48,7 +39,7 @@
 <section class="page-head">
   <div class="wrap narrow center">
     <h1>Página não encontrada</h1>
-    <p class="lead">O endereço pode ter mudado. Tente a <a href="/">página inicial</a> ou a <a href="/ajuda/">central de ajuda</a>.</p>
+    <p class="lead">O endereço pode ter mudado. Tente a <a href="/">página inicial</a>.</p>
   </div>
 </section>
 
@@ -58,16 +49,37 @@
     <div class="foot-top">
       <a class="foot-brand" href="/"><img src="/assets/brand/prontobackup-simbolo.svg" alt="" width="28" height="28"><strong>ProntoBackup</strong></a>
       <span class="foot-slogan">Backup simples. Pronto para restaurar.</span>
-      <a href="/comecar/?interesse=equipe">Fale com nossa equipe →</a>
+      <a href="/#lista">Entrar na lista de espera →</a>
     </div>
     <div class="foot-bottom">
       <span>© 2026 ProntoBackup</span>
-      <a href="mailto:%3ce-mail%20de%20suporte%3e">&lt;e-mail de suporte&gt;</a>
-      <a href="/ajuda/">Central de ajuda</a>
+      <a href="mailto:contatoprontobackup@gmail.com">contatoprontobackup@gmail.com</a>
+      
       <a href="/privacidade/">Privacidade</a>
     </div>
   </div>
 </footer>
+
+<dialog id="caixa-msg" class="dlg" aria-labelledby="contato-titulo">
+  <div class="dlg-head"><h2 id="contato-titulo">Enviar mensagem</h2><button type="button" class="dlg-x" id="contato-fechar" aria-label="Fechar">×</button></div>
+  <p class="dlg-sub">Escreva aqui e clique em Enviar. A mensagem chega direto na nossa equipe.</p>
+  <form id="contato-form" class="dlg-form" method="post" action="https://script.google.com/macros/s/AKfycbxRcuNH_aHRt-9ixsi9N7pKvCUqp_cal-Ph3ozx7o0ShgplW85cjYuTaC2cDlOj6IpC/exec" data-email="contatoprontobackup@gmail.com" novalidate>
+    <input type="hidden" name="interesse" value="mensagem">
+    <input type="hidden" name="pagina" value="">
+    <label for="c-nome">Nome</label>
+    <input id="c-nome" name="nome" type="text" autocomplete="name" required maxlength="80">
+    <label for="c-email">E-mail para resposta</label>
+    <input id="c-email" name="email" type="email" autocomplete="email" required maxlength="160">
+    <label for="c-msg">Mensagem</label>
+    <textarea id="c-msg" name="mensagem" rows="6" required maxlength="4000"></textarea>
+    <div class="hp" aria-hidden="true"><label for="c-site">Não preencha</label><input id="c-site" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <p class="legal">Ao enviar, você concorda que os seus dados sejam usados para responder a esta mensagem, conforme a <a href="/privacidade/">Política de Privacidade</a>.</p>
+    <button type="submit" class="btn btn-primary-strong btn-full" id="contato-btn">Enviar</button>
+  </form>
+  <p id="contato-msg" class="form-msg" role="alert" hidden></p>
+</dialog>
+<script src="/assets/contato.js" defer></script>
+
 <script src="/assets/anim.js" defer></script>
 </body>
 </html>
